@@ -1538,3 +1538,24 @@ msgstr "Janra görə sıralandı"
 
 msgid "Ülkeye göre sıralandı"
 msgstr "Ölkəyə görə sıralandı"
+
+msgid "Sıralama: Varsayılan"
+msgstr "Sıralama: Standart"
+
+msgid "Sıralama: Ada göre (A-Z)"
+msgstr "Sıralama: Ada görə (A-Z)"
+
+msgid "Sıralama: Ada göre (Z-A)"
+msgstr "Sıralama: Ada görə (Z-A)"
+
+msgid "Sıralama: Popülerliğe göre"
+msgstr "Sıralama: Populyarlığa görə"
+
+msgid "Sıralama: Bit hızına göre"
+msgstr "Sıralama: Bit sürətinə görə"
+
+msgid "Sıralama: Türe göre"
+msgstr "Sıralama: Janra görə"
+
+msgid "Sıralama: Ülkeye göre"
+msgstr "Sıralama: Ölkəyə görə"

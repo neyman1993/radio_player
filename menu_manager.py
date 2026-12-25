@@ -270,13 +270,13 @@ class MenuManager:
         filter_item = tools_menu.Append(-1, _("Listeyi filtrele...\t%s") % format_hotkey(*get_hotkey('FILTER_STATIONS')))
 
         sort_menu = wx.Menu()
-        sort_default_item = sort_menu.AppendRadioItem(-1, _("Varsayılan"))
-        sort_az_item = sort_menu.AppendRadioItem(-1, _("Ada göre (A-Z)"))
-        sort_za_item = sort_menu.AppendRadioItem(-1, _("Ada göre (Z-A)"))
-        sort_pop_item = sort_menu.AppendRadioItem(-1, _("Popülerliğe göre"))
-        sort_bitrate_item = sort_menu.AppendRadioItem(-1, _("Bit hızına göre"))
-        sort_genre_item = sort_menu.AppendRadioItem(-1, _("Türe göre"))
-        sort_country_item = sort_menu.AppendRadioItem(-1, _("Ülkeye göre"))
+        sort_default_item = sort_menu.AppendRadioItem(-1, _("Varsayılan\t%s") % format_hotkey(*get_hotkey('SORT_DEFAULT')))
+        sort_az_item = sort_menu.AppendRadioItem(-1, _("Ada göre (A-Z)\t%s") % format_hotkey(*get_hotkey('SORT_NAME_ASC')))
+        sort_za_item = sort_menu.AppendRadioItem(-1, _("Ada göre (Z-A)\t%s") % format_hotkey(*get_hotkey('SORT_NAME_DESC')))
+        sort_pop_item = sort_menu.AppendRadioItem(-1, _("Popülerliğe göre\t%s") % format_hotkey(*get_hotkey('SORT_POPULAR')))
+        sort_bitrate_item = sort_menu.AppendRadioItem(-1, _("Bit hızına göre\t%s") % format_hotkey(*get_hotkey('SORT_BITRATE')))
+        sort_genre_item = sort_menu.AppendRadioItem(-1, _("Türe göre\t%s") % format_hotkey(*get_hotkey('SORT_GENRE')))
+        sort_country_item = sort_menu.AppendRadioItem(-1, _("Ülkeye göre\t%s") % format_hotkey(*get_hotkey('SORT_COUNTRY')))
         self.sort_menu_items = {
             'default': sort_default_item,
             'name_asc': sort_az_item,

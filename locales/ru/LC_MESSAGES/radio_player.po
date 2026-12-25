@@ -1542,3 +1542,24 @@ msgstr "Отсортировано по жанру"
 
 msgid "Ülkeye göre sıralandı"
 msgstr "Отсортировано по стране"
+
+msgid "Sıralama: Varsayılan"
+msgstr "Сортировка: По умолчанию"
+
+msgid "Sıralama: Ada göre (A-Z)"
+msgstr "Сортировка: По названию (А-Я)"
+
+msgid "Sıralama: Ada göre (Z-A)"
+msgstr "Сортировка: По названию (Я-А)"
+
+msgid "Sıralama: Popülerliğe göre"
+msgstr "Сортировка: По популярности"
+
+msgid "Sıralama: Bit hızına göre"
+msgstr "Сортировка: По битрейту"
+
+msgid "Sıralama: Türe göre"
+msgstr "Сортировка: По жанру"
+
+msgid "Sıralama: Ülkeye göre"
+msgstr "Сортировка: По стране"

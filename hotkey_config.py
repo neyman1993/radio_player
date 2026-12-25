@@ -57,6 +57,13 @@ DEFAULT_HOTKEYS = {
             "SLEEP_TIMER": {"desc": _("Uyku Zamanlayıcısı"), "mod": wx.ACCEL_ALT, "key": ord('T')},
             "SCHEDULE_RECORD": {"desc": _("Kayıt Zamanlayıcısı"), "mod": wx.ACCEL_ALT | wx.ACCEL_SHIFT, "key": ord('R')},
             "OPEN_EQUALIZER": {"desc": _("Ekolayzır"), "mod": wx.ACCEL_CTRL | wx.ACCEL_SHIFT, "key": ord('E')},
+            "SORT_DEFAULT": {"desc": _("Sıralama: Varsayılan"), "mod": wx.ACCEL_CTRL, "key": ord('1')},
+            "SORT_NAME_ASC": {"desc": _("Sıralama: Ada göre (A-Z)"), "mod": wx.ACCEL_CTRL, "key": ord('2')},
+            "SORT_NAME_DESC": {"desc": _("Sıralama: Ada göre (Z-A)"), "mod": wx.ACCEL_CTRL, "key": ord('3')},
+            "SORT_POPULAR": {"desc": _("Sıralama: Popülerliğe göre"), "mod": wx.ACCEL_CTRL, "key": ord('4')},
+            "SORT_BITRATE": {"desc": _("Sıralama: Bit hızına göre"), "mod": wx.ACCEL_CTRL, "key": ord('5')},
+            "SORT_GENRE": {"desc": _("Sıralama: Türe göre"), "mod": wx.ACCEL_CTRL, "key": ord('6')},
+            "SORT_COUNTRY": {"desc": _("Sıralama: Ülkeye göre"), "mod": wx.ACCEL_CTRL, "key": ord('7')},
         }
     },
     "global": {
