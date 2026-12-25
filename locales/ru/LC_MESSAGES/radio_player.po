@@ -1,0 +1,1532 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.4.4\n"
+
+msgid "Radio Player"
+msgstr "Радио Плеер"
+
+msgid "Favoriler"
+msgstr "Избранное"
+
+msgid "Ülkeler"
+msgstr "Страны"
+
+msgid "önceki"
+msgstr "Предыдущая"
+
+msgid "Oynat"
+msgstr "Воспроизвести"
+
+msgid "sonraki"
+msgstr "Следующая"
+
+msgid "Ses Düzeyi:"
+msgstr "Громкость:"
+
+msgid "Duraklat"
+msgstr "Пауза"
+
+msgid "Radyo istasyonunu Ara"
+msgstr "Поиск радиостанций"
+
+msgid "Tümü"
+msgstr "Все"
+
+msgid "Tür"
+msgstr "Жанр"
+
+msgid "Ülke"
+msgstr "Страна"
+
+msgid "İstasyon ara..."
+msgstr "Найти станцию..."
+
+msgid "Ara"
+msgstr "Поиск"
+
+msgid "İstasyon Adı"
+msgstr "Название станции"
+
+msgid "Daha Fazla Yükle"
+msgstr "Загрузить ещё"
+
+msgid "Arama Sonuçları ({} istasyon)"
+msgstr "Результаты поиска ({} станций)"
+
+msgid "İstasyon bulunamadı"
+msgstr "Станции не найдены"
+
+msgid "Arama Hatası: {}"
+msgstr "Ошибка поиска: {}"
+
+msgid "Bağlantı kopyalandı"
+msgstr "URL скопирован"
+
+msgid "İstasyon favorilere eklendi"
+msgstr "Станция добавлена в избранное"
+
+msgid "İstasyon favorilerden çıkarıldı"
+msgstr "Станция удалена из избранного"
+
+msgid "{} istasyon bulundu"
+msgstr "Найдено {} станций"
+
+msgid "Oynatılıyor: {}"
+msgstr "Воспроизводится: {}"
+
+msgid "Şimdi oynatılan Şarkının adı kopyalandı"
+msgstr "Название сейчас воспроизводимой песни скопировано"
+
+msgid "Şarkı hakkında bilgi mevcut değil"
+msgstr "Нет информации о песне"
+
+msgid "İstasyon  hakkında"
+msgstr "Информация о станции"
+
+msgid "Ad:"
+msgstr "Название:"
+
+msgid "Ülke:"
+msgstr "Страна:"
+
+msgid "Dil:"
+msgstr "Язык:"
+
+msgid "Bit Hızı:"
+msgstr "Битрейт:"
+
+msgid "Format:"
+msgstr "Формат:"
+
+msgid "Etiketler:"
+msgstr "Метки:"
+
+msgid "Web Sitesi:"
+msgstr "Веб-сайт:"
+
+msgid "Dosya"
+msgstr "Файл"
+
+msgid "Ülkelerin yükleme hatası: {str(e)}"
+msgstr "Ошибка загрузки стран: {str(e)}"
+
+msgid "İstasyon oynatma hatası"
+msgstr "Ошибка воспроизведения станции"
+
+msgid "Oynatma hatası: {str(e)}"
+msgstr "Ошибка воспроизведения: {str(e)}"
+
+msgid "Ayarları kaydetme hatası: {str(e)}"
+msgstr "Ошибка сохранения настроек: {str(e)}"
+
+msgid "Favorilerin kaydetme hatası: {str(e)}"
+msgstr "Ошибка сохранения избранного: {str(e)}"
+
+msgid "İstasyon yükleme hatası: {str(e)}"
+msgstr "Ошибка загрузки станции: {str(e)}"
+
+msgid "Hata: {error_message}"
+msgstr "Ошибка: {error_message}"
+
+msgid "Oynatma: {station_name}"
+msgstr "Воспроизведение: {station_name}"
+
+msgid "Yardım"
+msgstr "Справка"
+
+msgid "Tema Ayarları"
+msgstr "Настройки темы"
+
+msgid "Karanlık tema"
+msgstr "Темная тема"
+
+msgid "Dil Ayarları"
+msgstr "Настройки языка"
+
+msgid "Dil seçin:"
+msgstr "Выберите язык:"
+
+msgid "Arama Ayarları"
+msgstr "Настройки поиска"
+
+msgid "Arama limiti:"
+msgstr "Лимит поиска:"
+
+msgid "Tamam"
+msgstr "ОК"
+
+msgid "İptal"
+msgstr "Отмена"
+
+msgid "Dil değişikliklerinin uygulanması için programı yeniden başlatmak gerekiyor. Şimdi yeniden başlatmak ister misiniz?"
+msgstr "Необходимо перезапустить программу для применения изменений языка. Хотите перезапустить сейчас?"
+
+msgid "Dil değişikliği"
+msgstr "Изменение языка"
+
+msgid "Azerbaycan"
+msgstr "Азербайджанский"
+
+msgid "İngilizce"
+msgstr "Английский"
+
+msgid "Rusça"
+msgstr "Русский"
+
+msgid "Türkçe"
+msgstr "Турецкий"
+
+msgid "Benim İstasyonlarım"
+msgstr "Мои радио станции"
+
+msgid "Tekrarlanan istasyonları gizle"
+msgstr "Скрывать повторяющиеся станции"
+
+msgid "Türler"
+msgstr "Жанры"
+
+msgid "Müzik türleri yükleme hatası: {error}"
+msgstr "Ошибка загрузки музыкальных жанров: {error}"
+
+msgid "Hata"
+msgstr "Ошибка"
+
+msgid "Yardım dosyası bulunamadı"
+msgstr "Файл справки не найден"
+
+msgid "Hakkında"
+msgstr "О программе"
+
+msgid "Görme engelliler için erişilebilir radyo dinleme programı. Geliştirici Neyman Agayev. E-posta neyman.agayev@gmail.com"
+msgstr "Доступная программа для прослушивания радио для людей с нарушением зрения. Разработчик Neyman Agayev. E-mail: neyman.agayev@gmail.com"
+
+msgid "Genel"
+msgstr "Общие"
+
+msgid "Kayıt Ayarları"
+msgstr "Настройки записи"
+
+msgid "Kayıt klasörü:"
+msgstr "Папка для записи:"
+
+msgid "Kayıt formatı:"
+msgstr "Формат записи:"
+
+msgid "Kayıt kalitesi (kbps):"
+msgstr "Качество записи (кбит/с):"
+
+msgid "Kayıt klasörü seçin:"
+msgstr "Выберите папку для записи:"
+
+msgid "Her radyo istasyonunun kayıtlarını ayrı klasörlerde tut."
+msgstr "Сохранять записи каждой радиостанции в отдельной папке."
+
+msgid "Kayıt durduruldu"
+msgstr "Запись остановлена"
+
+msgid "Kayıt durdurma hatası"
+msgstr "Ошибка остановки записи"
+
+msgid "Kayıt için önce bir istasyon başlatın"
+msgstr "Сначала запустите станцию для записи"
+
+msgid "FFmpeg bulunamadı"
+msgstr "FFmpeg не найден"
+
+msgid "Kayıt başlatıldı"
+msgstr "Запись начата"
+
+msgid "Kayıt başlatma hatası"
+msgstr "Ошибка начала записи"
+
+msgid "Kayıt yapılmıyor"
+msgstr "Запись не идет"
+
+msgid "Kayıt devam ettiriliyor"
+msgstr "Запись продолжается"
+
+msgid "Kayıt duraklatıldı"
+msgstr "Запись приостановлена"
+
+msgid "Duraklama/devam ettirme hatası"
+msgstr "Ошибка приостановки/возобновления"
+
+msgid "Kayıt"
+msgstr "Запись"
+
+msgid "Gözat"
+msgstr "Обзор"
+
+msgid "Ana pencere kısayolları"
+msgstr "Горячие клавиши главного окна"
+
+msgid "Oynat/Duraklat"
+msgstr "Воспроизведение/Пауза"
+
+msgid "Önceki istasyon"
+msgstr "Предыдущая станция"
+
+msgid "Sonraki istasyon"
+msgstr "Следующая станция"
+
+msgid "Sesi artır"
+msgstr "Увеличить громкость"
+
+msgid "Sesi azalt"
+msgstr "Уменьшить громкость"
+
+msgid "Şarkı adını kopyala"
+msgstr "Копировать название песни"
+
+msgid "İstasyon bilgisi"
+msgstr "Информация о станции"
+
+msgid "Yayın URL'sini kopyala"
+msgstr "Копировать URL потока"
+
+msgid "Taşımak için işaretle"
+msgstr "Пометить для перемещения"
+
+msgid "İstasyonu yapıştır"
+msgstr "Вставить станцию"
+
+msgid "Taşımayı iptal et"
+msgstr "Отменить перемещение"
+
+msgid "Ana Menü Kısayolları"
+msgstr "Горячие клавиши главного меню"
+
+msgid "İstasyon ara"
+msgstr "Поиск станции"
+
+msgid "Çıkış"
+msgstr "Выход"
+
+msgid "Global kısayol tuşları"
+msgstr "Глобальные горячие клавиши"
+
+msgid "Pencereyi göster/gizle"
+msgstr "Показать/Скрыть окно"
+
+msgid "Atanmamış"
+msgstr "Не назначено"
+
+msgid "Kısayol Tuşu Ata"
+msgstr "Назначить горячую клавишу"
+
+msgid "Lütfen istediğiniz tuş kombinasyonuna basın. İptal etmek için Esc tuşuna basın."
+msgstr "Пожалуйста, нажмите желаемое сочетание клавиш. Для отмены нажмите Esc."
+
+msgid "Atama için lütfen Ctrl, Alt veya Shift gibi bir değiştirici tuşla birlikte bir tuş kullanın."
+msgstr "Для назначения используйте клавишу в сочетании с модификатором, таким как Ctrl, Alt или Shift."
+
+msgid "Uyarı"
+msgstr "Предупреждение"
+
+msgid "Değiştir"
+msgstr "Изменить"
+
+msgid "Kısayol Tuşları"
+msgstr "Горячие клавиши"
+
+msgid "Kısayol tuşları güncellendi."
+msgstr "Горячие клавиши обновлены."
+
+msgid "Geri Yükle"
+msgstr "Восстановить"
+
+msgid "Ses cihazı değiştirilemedi. Eski cihaz kullanılmaya devam ediliyor."
+msgstr "Не удалось сменить аудиоустройство. Продолжается использование старого устройства."
+
+msgid "içerik menü öğeleri"
+msgstr "Элементы контекстного меню"
+
+msgid "Varsayılan cihaz"
+msgstr "Устройство по умолчанию"
+
+msgid "Ses çıkış cihazı:"
+msgstr "Устройство вывода звука:"
+
+msgid "İstasyon Ara\t%s"
+msgstr "Поиск станции\t%s"
+
+msgid "Ayarlar\t%s"
+msgstr "Настройки\t%s"
+
+msgid "Çıkış\t%s"
+msgstr "Выход\t%s"
+
+# Меню "Запись"
+msgid "Kaydı Başlat\t%s"
+msgstr "Начать запись\t%s"
+
+msgid "Kaydı Duraklat\t%s"
+msgstr "Приостановить запись\t%s"
+
+msgid "Kaydı Durdur\t%s"
+msgstr "Остановить запись\t%s"
+
+msgid "Kaydı Devam Et\t%s"
+msgstr "Продолжить запись\t%s"
+
+# Меню "Справка"
+msgid "Yardım\t%s"
+msgstr "Справка\t%s"
+
+msgid "Hakkında\t%s"
+msgstr "О программе\t%s"
+
+msgid "Ayarlar"
+msgstr " Настройки"
+
+msgid "Varsayılan"
+msgstr "По умолчанию"
+
+msgid "Favorilerden Çıkar"
+msgstr "Удалить из избранного"
+
+msgid "Favorilere Ekle"
+msgstr "Добавить в избранное"
+
+msgid "istasyon hakkında"
+msgstr "Информация о станции"
+
+msgid "Akış URL'sini Kopyala"
+msgstr "Копировать URL потока"
+
+msgid "Geçerli şarkının adını kopyala"
+msgstr "Копировать название текущей песни"
+
+msgid "Popüler istasyonlar"
+msgstr "Популярные радиостанции"
+
+msgid "Yükleniyor..."
+msgstr "Загрузка..."
+
+msgid "Popüler istasyonları yükleme hatası: {error}"
+msgstr "Ошибка загрузки популярных станций: {error}"
+
+msgid "İstasyonu Düzenle"
+msgstr "Редактировать станцию"
+
+msgid "İstasyon Adı:"
+msgstr "Название станции:"
+
+msgid "Yayın URL'si:"
+msgstr "URL потока:"
+
+msgid "Kaydet"
+msgstr "Сохранить"
+
+msgid "Taşınacak istasyon seçildi: "
+msgstr "Выбрана станция для перемещения: "
+
+msgid "Taşınacak istasyon seçilmedi"
+msgstr "Станция для перемещения не выбрана"
+
+msgid "Sadece favoriler listesinde taşınabilir"
+msgstr "Перемещение возможно только в списке избранного"
+
+msgid "Hedef konum seçilmedi"
+msgstr "Не выбрана целевая позиция"
+
+msgid "Taşındı: "
+msgstr "Перемещено: "
+
+msgid "Taşıma iptal edildi: "
+msgstr "Перемещение отменено: "
+
+msgid "Taşıma işlemi zaten boş"
+msgstr "Буфер перемещения пуст"
+
+msgid "Değişiklikler kaydedildi"
+msgstr "Изменения сохранены"
+
+msgid "Geçici olarak düzenlendi (Kaydedilemedi)"
+msgstr "Временно изменено (не сохранено)"
+
+msgid "Bu liste düzenlenemez"
+msgstr "Этот список нельзя редактировать"
+
+msgid "İstasyonu düzenle"
+msgstr "Редактировать станцию"
+
+msgid "Favorilere ekle/kaldır"
+msgstr "Добавить/Удалить из избранного"
+
+msgid "Kaydı başlat/durdur"
+msgstr "Начать/Остановить запись"
+
+msgid "Kaydı duraklat/devam ettir"
+msgstr "Пауза/Продолжить запись"
+
+msgid "Kaldır"
+msgstr "Удалить"
+
+msgid "Ekle"
+msgstr "Добавить"
+
+msgid "Kısayol tuşlarını varsayılana sıfırla"
+msgstr " \"Сбросить горячие клавиши к значениям по умолчанию"
+
+msgid "Tüm kısayol tuşlarını varsayılan ayarlara sıfırlamak istediğinize emin misiniz? Bu işlem geri alınamaz."
+msgstr "Вы уверены, что хотите сбросить все горячие клавиши на значения по умолчанию? Это действие нельзя отменить."
+
+msgid "Sıfırlama onayı"
+msgstr "Подтверждение сброса"
+
+msgid "Kısayol tuşu atama"
+msgstr "Назначение горячей клавиши"
+
+msgid "Tuş çakışması"
+msgstr "Düymə konflikti"
+
+msgid ""
+"Bu kombinasyon şu işlem için zaten kullanılıyor: '{}'.\n"
+"Lütfen başka bir kombinasyon seçin."
+msgstr ""
+"Эта комбинация уже используется для следующего действия: '{}'.\n"
+"Пожалуйста, выберите другую комбинацию."
+
+msgid "Atama için bir değiştirici tuş (Ctrl, Alt, Shift) kullanın. Tek tuş atamasına sadece F1-F12 tuşları için izin verilir."
+msgstr "Для назначения используйте модификатор (Ctrl, Alt, Shift). Одноклавишное назначение разрешено только для клавиш F1–F12."
+
+msgid "A&raçlar"
+msgstr "&Инструменты"
+
+msgid "&Uyku Zamanlayıcısı...\t%s"
+msgstr "Таймер &сна...\t%s"
+
+msgid "Program açıldığında son istasyonu otomatik oynat"
+msgstr "Автоматически воспроизводить последнюю станцию при запуске"
+
+# --- Интерфейс Таймера Сна (Sleep Timer UI) ---
+msgid "Uyku Zamanlayıcısı"
+msgstr "Таймер сна"
+
+msgid "Süre Ayarla"
+msgstr "Настройка времени"
+
+msgid "Saat:"
+msgstr "Часы:"
+
+msgid "Saat"
+msgstr "Часы"
+
+msgid "Dakika:"
+msgstr "Минуты:"
+
+msgid "Dakika"
+msgstr "Минуты"
+
+msgid "Süre dolunca ne yapılsın?"
+msgstr "Действие по истечении времени?"
+
+msgid "Programı Kapat"
+msgstr "Закрыть программу"
+
+msgid "Bilgisayarı Kapat"
+msgstr "Выключить компьютер"
+
+msgid "Başlat"
+msgstr "Запустить"
+
+msgid "Zamanlayıcıyı İptal Et"
+msgstr "Отменить таймер"
+
+msgid "Kapat"
+msgstr "Закрыть"
+
+msgid "Kalan Süre"
+msgstr "Оставшееся время"
+
+msgid "Planlanan İşlem"
+msgstr "Запланированное действие"
+
+msgid "Kalan:"
+msgstr "Осталось:"
+
+msgid "Bilgisayar Kapatılıyor"
+msgstr "Выключение компьютера"
+
+msgid "Program Kapatılıyor"
+msgstr "программа Закрывается"
+
+msgid "Lütfen bir süre girin."
+msgstr "Пожалуйста, введите время."
+
+msgid "Zamanlayıcı başlatıldı: {h} saat {m} dakika."
+msgstr "Таймер запущен: {h} ч. {m} мин."
+
+msgid "Zamanlayıcı iptal edildi."
+msgstr "Таймер отменен."
+
+msgid "Süre doldu. Bilgisayar kapatılıyor."
+msgstr "Время истекло. Компьютер выключается."
+
+msgid "Süre doldu. Program kapatılıyor."
+msgstr "Время истекло. Программа закрывается."
+
+msgid "Ülkelerin yükleme hatası (tüm sunucular denendi)."
+msgstr "Ошибка загрузки стран (все серверы были проверены)."
+
+msgid "Ağ önbelleği"
+msgstr "буфер"
+
+msgid "Ağ önbelleği ayarı"
+msgstr "Настройка буфера"
+
+msgid "Ağ önbelleği (sn):"
+msgstr "буфер (сек):"
+
+msgid "Kesilmeleri azaltır ama ilk başlatma süresini biraz uzatabilir."
+msgstr "Уменьшает прерывания, но может немного увеличить время начала воспроизведения."
+
+msgid "BASS başlatma hatası: {error}"
+msgstr "Ошибка инициализации BASS: {error}\"msgid \"Sürüm"
+
+msgid "Sürüm: %s"
+msgstr "Версия: %s"
+
+msgid "Radio Player - bağlanılıyor: {station_name}"
+msgstr "Радио плеер - подключение: {station_name}"
+
+msgid "Radio Player - bağlanılıyor..."
+msgstr "Радио плеер - подключение..."
+
+msgid "Radio Player - {station_name}"
+msgstr "Радио плеер - {station_name}"
+
+msgid "Kayıt Zamanlayıcısı..."
+msgstr "Планировщик записи..."
+
+msgid "Zamanlanmış Kayıtlar"
+msgstr "Запланированные записи"
+
+msgid "Yeni görev"
+msgstr "Новая задача"
+
+msgid "Görevi düzenle"
+msgstr "Редактировать задачу"
+
+msgid "Görevi sil"
+msgstr "Удалить задачу"
+
+msgid "İstasyon"
+msgstr "Станция"
+
+msgid "Süre (dakika)"
+msgstr "Длительность (минуты)"
+
+msgid "Tekrar:"
+msgstr "Повтор:"
+
+msgid "Her gün"
+msgstr "Ежедневно"
+
+msgid "Günleri seç"
+msgstr "Выбрать дни"
+
+# Дни недели
+msgid "Pazartesi"
+msgstr "Понедельник"
+
+msgid "Salı"
+msgstr "Вторник"
+
+msgid "Çarşamba"
+msgstr "Среда"
+
+msgid "Perşembe"
+msgstr "Четверг"
+
+msgid "Cuma"
+msgstr "Пятница"
+
+msgid "Cumartesi"
+msgstr "Суббота"
+
+msgid "Pazar"
+msgstr "Воскресенье"
+
+# После записи
+msgid "Kayıt bitince"
+msgstr "После записи"
+
+msgid "Hiçbir şey yapma"
+msgstr "Ничего не делать"
+
+msgid "Programı kapat"
+msgstr "Закрыть программу"
+
+msgid "Bilgisayarı kapat"
+msgstr "Выключить компьютер"
+
+# Windows планировщик
+msgid "Windows planlayıcıya eklendi"
+msgstr "Добавлено в планировщик Windows"
+
+msgid "Windows planlayıcıdan silindi"
+msgstr "Удалено из планировщика Windows"
+
+msgid "Windows planlayıcı hatası"
+msgstr "Ошибка планировщика Windows"
+
+# Озвучка
+msgid "bir kez"
+msgstr "один раз"
+
+msgid "her gün"
+msgstr "ежедневно"
+
+msgid "günler"
+msgstr "дни"
+
+msgid "hiçbir şey yapma"
+msgstr "ничего не делать"
+
+msgid "programı kapat"
+msgstr "закрыть программу"
+
+msgid "bilgisayarı kapat"
+msgstr "выключить компьютер"
+
+msgid "yalnızca program içinde"
+msgstr "только в программе"
+
+msgid "Geçersiz tarih veya saat"
+msgstr "Неверная дата или время"
+
+msgid "Günler: {days}"
+msgstr "Дни: {days}"
+
+msgid "Seçili günler"
+msgstr "Выбранные дни"
+
+msgid "Bir kez"
+msgstr "Один раз"
+
+msgid "Windows planlayıcısında. Ad: {name}"
+msgstr "В планировщике Windows. Имя: {name}"
+
+msgid "Görev eklendi"
+msgstr "Задача добавлена"
+
+msgid "Görev güncellendi"
+msgstr "Задача обновлена"
+
+msgid "Düzenle"
+msgstr "Редактировать"
+
+msgid "Sil"
+msgstr "Удалить"
+
+msgid "Windows planlayıcıya ekle"
+msgstr "Добавить в планировщик Windows"
+
+msgid "Windows planlayıcıdan sil"
+msgstr "Удалить из планировщика Windows"
+
+msgid "Görev silindi"
+msgstr "Задача удалена"
+
+msgid "Kayıt Zamanlayıcısı"
+msgstr "Планировщик записи"
+
+msgid "Görev ekle"
+msgstr "Добавить задачу"
+
+msgid "Görevler"
+msgstr "Задачи"
+
+msgid "Yıl"
+msgstr "Год"
+
+msgid "Ay"
+msgstr "Месяц"
+
+msgid "Gün"
+msgstr "День"
+
+msgid "Süre:"
+msgstr "Длительность:"
+
+msgid "Tarih ve saat"
+msgstr "Дата и время"
+
+msgid "Kayıt Zamanlayıcısı...\t%s"
+msgstr "Планировщик записи...\t%s"
+
+msgid "Bilinmeyen istasyon"
+msgstr "Неизвестная станция"
+
+msgid "Bilinmiyor"
+msgstr "Неизвестно"
+
+msgid "Görev bulunamadı"
+msgstr "Задача не найдена"
+
+msgid "Görev seçin"
+msgstr "Выберите задачу"
+
+msgid "Tarih:"
+msgstr "Дата:"
+
+msgid "Kayıt görevleri"
+msgstr "Задачи записи"
+
+msgid "Planlayıcı görevi oluşturulamadı"
+msgstr "Не удалось создать задачу планировщика"
+
+msgid "Planlayıcı görevi silinemedi"
+msgstr "Не удалось удалить задачу планировщика"
+
+msgid "Windows planlayıcısında"
+msgstr "В планировщике Windows"
+
+msgid "Windows planlayıcısında değil"
+msgstr "Не в планировщике Windows"
+
+msgid "Windows planlayıcısına eklendi: {name}. Başlatma zamanı: {time}"
+msgstr "Добавлено в планировщик Windows: {name}. Время запуска: {time}"
+
+msgid "Windows planlayıcısından silindi"
+msgstr "Удалено из планировщика Windows"
+
+msgid "Zaman gelecekte olmalı"
+msgstr "Время должно быть в будущем"
+
+msgid "yalnızca program"
+msgstr "Только в программе"
+
+msgid "{station}. Zaman: {next_run}. Süre: {duration} dakika. Tekrar: {recurrence}. Kayıt bitince: {after_action}. {scheduler}"
+msgstr "{station}. Время: {next_run}. Длительность: {duration} минут. Повтор: {recurrence}. После записи: {after_action}. {scheduler}"
+
+msgid "İstasyon listesi"
+msgstr "Список станций"
+
+msgid "İstasyon seçin"
+msgstr "Выберите станцию"
+
+msgid "İstasyon zamanında başlatılamadı"
+msgstr "Не удалось вовремя запустить станцию"
+
+msgid "Zamanlanmış kayıt başladı"
+msgstr "Запланированная запись началась"
+
+msgid "Zamanlanmış kayıt başlatılıyor: {station_name}"
+msgstr "Запланированная запись запускается: {station_name}"
+
+msgid "Zamanlanmış kayıt başlatma hatası: {error}"
+msgstr "Ошибка запуска запланированной записи: {error}"
+
+msgid "Zamanlanmış kayıt başlatılamadı"
+msgstr "Не удалось запустить запланированную запись"
+
+msgid "Zamanlanmış kayıt tamamlandı"
+msgstr "Запланированная запись завершена"
+
+msgid "Zamanlanmış kaydı durdurma hatası"
+msgstr "Ошибка остановки запланированной записи"
+
+msgid "İstasyonun başlaması bekleniyor"
+msgstr "Ожидание запуска станции"
+
+msgid "Windows planlayıcısına eklendi: {name}"
+msgstr "Добавлено в планировщик Windows: {name}"
+
+msgid "Windows planlayıcısında: {name}"
+msgstr "В планировщике Windows: {name}"
+
+msgid "Tarih. Gün.ay.yıl biçimini kullanın. Örnek: 16.04.2026"
+msgstr "Дата. Используйте формат день.месяц.год. Пример: 16.04.2026"
+
+msgid "Saat. Saat:dakika biçimini kullanın. Örnek: 04:24"
+msgstr "Время. Используйте формат часы:минуты. Пример: 04:24"
+
+msgid "Süre. Saat iki nokta dakika biçimini kullanın. Örnek: 2:30"
+msgstr "Длительность. Используйте формат часы:минуты. Пример: 2:30"
+
+msgid "Geçersiz süre. Saat:dakika biçimini kullanın"
+msgstr "Неверная длительность. Используйте формат часы:минуты"
+
+msgid "Saat ve dakika:"
+msgstr "Время:"
+
+msgid "Başlangıç"
+msgstr "Начало"
+
+msgid "Süre"
+msgstr "Длительность"
+
+msgid "Tekrar"
+msgstr "Повтор"
+
+msgid "{station}. Zaman: {next_run}. Süre: {duration} dakika. "
+msgstr "{station}. Время: {next_run}. Длительность: {duration} минут. "
+
+msgid "URL aç"
+msgstr "Открыть URL"
+
+msgid "URL aç...\t%s"
+msgstr "Открыть URL...\t%s"
+
+msgid "İstasyon adı:"
+msgstr "Название станции:"
+
+msgid "İstasyon adı"
+msgstr "Название станции"
+
+msgid "İstasyon adı boş bırakılırsa bağlantıdan ad oluşturulur."
+msgstr "Если название станции не указано, оно будет создано из ссылки."
+
+msgid "Yayın URL'si gerekli"
+msgstr "Требуется URL потока"
+
+msgid "Geçerli bir URL girin"
+msgstr "Введите корректный URL"
+
+msgid "Favorilere ekle"
+msgstr "Добавить в избранное"
+
+msgid "Playlist'e ekle"
+msgstr "Добавить в плейлист"
+
+msgid "Playlist seçin"
+msgstr "Выберите плейлист"
+
+msgid "Seç"
+msgstr "Выбрать"
+
+msgid "Yeni playlist oluştur"
+msgstr "Создать новый плейлист"
+
+msgid "Yeni playlist adı"
+msgstr "Название нового плейлиста"
+
+msgid "Playlist adı boş olamaz"
+msgstr "Название плейлиста не может быть пустым"
+
+msgid "Playlist sistemi bulunamadı"
+msgstr "Система плейлистов не найдена"
+
+msgid "Playlist'e eklendi"
+msgstr "Добавлено в плейлист"
+
+msgid "Playlist'e eklenemedi"
+msgstr "Не удалось добавить в плейлист"
+
+msgid "Oluştur"
+msgstr "Создать"
+
+msgid "Playlist'ten sil\t%s"
+msgstr "Удалить из плейлиста\t%s"
+
+msgid "Playlist'ten sil"
+msgstr "Удалить из плейлиста"
+
+msgid "Dinleme geçmişini etkinleştir"
+msgstr "Включить историю прослушивания"
+
+msgid "Geçmiş limiti:"
+msgstr "Лимит истории:"
+
+msgid "Sınırsız"
+msgstr "Неограниченно"
+
+msgid "Son dinlenenler"
+msgstr "Недавно прослушанные"
+
+msgid "Dinleme geçmişi kaydedilemedi: {error}"
+msgstr "Не удалось сохранить историю прослушивания: {error}"
+
+msgid "Yerel veritabanı bulunamadı"
+msgstr "Локальная база данных не найдена"
+
+msgid "İstasyon: {stations}, ülke: {countries}, tür: {genres}"
+msgstr "Станций: {stations}, стран: {countries}, жанров: {genres}"
+
+msgid "Radio Browser sunucusuna bağlanılıyor..."
+msgstr "Подключение к серверу Radio Browser..."
+
+msgid "Denenen sunucu: {server}"
+msgstr "Проверяется сервер: {server}"
+
+msgid "Sunucudan geçersiz cevap alındı"
+msgstr "Получен неверный ответ от сервера"
+
+msgid "Alınan istasyon sayısı: {count}"
+msgstr "Получено станций: {count}"
+
+msgid "Sunucudan toplam alınan istasyon sayısı: {count}"
+msgstr "Всего получено станций с сервера: {count}"
+
+msgid "Sunucu hatası: {error}"
+msgstr "Ошибка сервера: {error}"
+
+msgid "Veritabanı indirilemedi: {error}"
+msgstr "Не удалось скачать базу данных: {error}"
+
+msgid "Geçerli istasyon sayısı: {count}"
+msgstr "Текущее количество станций: {count}"
+
+msgid "Tekrarlanan istasyonları gizle: açık"
+msgstr "Скрытие повторяющихся станций: включено"
+
+msgid "Tekrarlanan istasyonları gizle: kapalı"
+msgstr "Скрытие повторяющихся станций: выключено"
+
+msgid "Bulunan ülke sayısı: {count}"
+msgstr "Найдено стран: {count}"
+
+msgid "Bulunan tür sayısı: {count}"
+msgstr "Найдено жанров: {count}"
+
+msgid "Veritabanı kaydedildi: {file}"
+msgstr "База данных сохранена: {file}"
+
+msgid "Bitti."
+msgstr "Готово."
+
+msgid "Yerel veritabanı"
+msgstr "Локальная база данных"
+
+msgid "Yerel veritabanı hazırlanıyor..."
+msgstr "Подготовка локальной базы данных..."
+
+msgid "Hata: {error}"
+msgstr "Ошибка: {error}"
+
+msgid "Yerel veritabanı kullanıma hazır."
+msgstr "Локальная база данных готова к использованию."
+
+msgid "Yerel veritabanı güncellenemedi. Eski veritabanı varsa kullanılmaya devam eder."
+msgstr "Локальную базу данных не удалось обновить. Если старая база есть, она продолжит использоваться."
+
+msgid "İşlem devam ediyor, lütfen bitmesini bekleyin."
+msgstr "Операция продолжается, пожалуйста, дождитесь завершения."
+
+msgid "Yerel veritabanını indir / güncelle"
+msgstr "Загрузить / обновить локальную базу"
+
+msgid "Yerel Radio Browser veritabanını kullan"
+msgstr "Использовать локальную базу Radio Browser"
+
+msgid "Tekrarlar ülke, tür ve arama sonuçlarında ayrı ayrı gizlenecek."
+msgstr "Повторы будут скрываться отдельно в странах, жанрах и результатах поиска."
+
+msgid "Güncelleme bulundu"
+msgstr "Найдено обновление"
+
+msgid "Yeni sürüm bulundu: {version}"
+msgstr "Найдена новая версия: {version}"
+
+msgid "Yenilikler"
+msgstr "Что нового"
+
+msgid "Güncelle"
+msgstr "Обновить"
+
+msgid "Güncelleme indiriliyor"
+msgstr "Загрузка обновления"
+
+msgid "Dosya indiriliyor..."
+msgstr "Загрузка файла..."
+
+msgid "Güncelleme bulunamadı."
+msgstr "Обновлений не найдено"
+
+msgid "Güncelleme ZIP dosyası bulunamadı."
+msgstr "ZIP файл обновления не найден"
+
+msgid "Güncelleme kontrol hatası: {error}"
+msgstr "Ошибка проверки обновления: {error}"
+
+msgid "updater.exe bulunamadı."
+msgstr "Файл updater.exe не найден"
+
+msgid "Güncellemeleri denetle"
+msgstr "Проверить обновления"
+
+msgid "Güncelleme"
+msgstr "Обновление"
+
+msgid "Dosya indiriliyor... {percent}%"
+msgstr "Загрузка файла... {percent}%"
+
+msgid "Güncelleme indirildi. Program yeniden başlatılacak."
+msgstr "Обновление загружено. Программа будет перезапущена."
+
+msgid "Güncelleme indirme hatası: {error}"
+msgstr "Ошибка загрузки обновления: {error}"
+
+msgid "İndirme devam ediyor, lütfen bitmesini bekleyin."
+msgstr "Загрузка продолжается, пожалуйста, дождитесь завершения."
+
+msgid "İşlem kullanıcı tarafından iptal edildi."
+msgstr "Операция отменена пользователем."
+
+msgid "İptal ediliyor..."
+msgstr "Отмена..."
+
+msgid "Bağlantı hatası, başka sunucu deneniyor..."
+msgstr "Ошибка подключения, пробуем другой сервер..."
+
+msgid "Bağlantı hatası, başka sunucu ile devam edildi."
+msgstr "Ошибка подключения, продолжение через другой сервер."
+
+msgid "Bas Güçlendirme"
+msgstr "Усиление басов"
+
+msgid "Bağlantı iptal edildi"
+msgstr "Подключение отменено"
+
+msgid "Başka bir zamanlanmış görev zaten çalışıyor"
+msgstr "Другая запланированная задача уже выполняется"
+
+msgid "Bu kombinasyon zaten kullanılıyor: {}"
+msgstr "Эта комбинация уже используется: {}"
+
+msgid "Bu liste desteklenmiyor"
+msgstr "Этот список не поддерживается"
+
+msgid "Caz"
+msgstr "Джаз"
+
+msgid "Cmt"
+msgstr "Сб"
+
+msgid "Cum"
+msgstr "Пт"
+
+msgid "Dosya kaydetme hatası: {error}"
+msgstr "Ошибка сохранения файла: {error}"
+
+msgid "Ekolayzır sıfırlandı"
+msgstr "Эквалайзер сброшен"
+
+msgid "Ekolayzır:"
+msgstr "Эквалайзер:"
+
+msgid "Elektronik"
+msgstr "Электроника"
+
+msgid "Favorilerin kaydetme hatası: {error}"
+msgstr "Ошибка сохранения избранного: {error}"
+
+msgid "Geçersiz yayın adresi"
+msgstr "Недействительный адрес потока"
+
+msgid "Görev düzenle"
+msgstr "Редактировать задачу"
+
+msgid "Gün seçin"
+msgstr "Выберите день"
+
+msgid "Her frekans bandını -15 dB ile +15 dB arasında ayarlayın:"
+msgstr "Настройте каждую полосу частот от -15 дБ до +15 дБ:"
+
+msgid "Kapalı"
+msgstr "Выключен"
+
+msgid "Kaydetme hatası"
+msgstr "Ошибка сохранения"
+
+msgid "Klasik"
+msgstr "Классика"
+
+msgid "M3U dosyası okuma hatası: {error}"
+msgstr "Ошибка чтения файла M3U: {error}"
+
+msgid "Normal (Düz)"
+msgstr "Обычный (Плоский)"
+
+msgid "Oynatma"
+msgstr "Воспроизведение"
+
+msgid "Oynatma hatası: {error}"
+msgstr "Ошибка воспроизведения: {error}"
+
+msgid "Paz"
+msgstr "Вс"
+
+msgid "Per"
+msgstr "Чт"
+
+msgid "Playlist yükleme hatası: {error}"
+msgstr "Ошибка загрузки плейлиста: {error}"
+
+msgid "Pop"
+msgstr "Поп"
+
+msgid "Popüler istasyonları yükleme hatası (tüm sunucular denendi)."
+msgstr "Ошибка загрузки популярных станций (проверены все серверы)."
+
+msgid "Pzt"
+msgstr "Пн"
+
+msgid "Radio Player - {metadata}"
+msgstr "Радио Плеер - {metadata}"
+
+msgid "Radio Player - {station_name} - {metadata}"
+msgstr "Радио Плеер - {station_name} - {metadata}"
+
+msgid "Rock"
+msgstr "Рок"
+
+msgid "Sal"
+msgstr "Вт"
+
+msgid "Sunucu bağlantı hatası (tüm sunucular denendi)"
+msgstr "Ошибка подключения к серверу (проверены все серверы)"
+
+msgid "Sıfırla"
+msgstr "Сбросить"
+
+msgid "Tarih"
+msgstr "Дата"
+
+msgid "Vokal / Konuşma"
+msgstr "Вокал / Речь"
+
+msgid "Windows"
+msgstr "Windows"
+
+msgid "Yayın URL'si"
+msgstr "URL потока"
+
+msgid "Yayın bağlantısı kesildi, sonraki istasyona geçiliyor..."
+msgstr "Соединение с потоком прервано, переключение на следующую станцию..."
+
+msgid "Yayın bağlantısı kesildi, yeniden bağlanılıyor..."
+msgstr "Соединение с потоком прервано, переподключение..."
+
+msgid "Yayın bağlantısı kesildi."
+msgstr "Соединение с потоком прервано."
+
+msgid "Yayın kesildiğinde otomatik yeniden bağlan"
+msgstr "Автоматически переподключаться при обрыве потока"
+
+msgid "Yayın tamponlanıyor, bağlantı yavaş..."
+msgstr "Буферизация потока, медленное соединение..."
+
+msgid "Yeniden bağlanma başarısız oldu, sonraki istasyona geçiliyor..."
+msgstr "Не удалось переподключиться, переключение на следующую станцию..."
+
+msgid "Yeniden bağlanma başarısız oldu."
+msgstr "Не удалось переподключиться."
+
+msgid "Yeniden bağlanma denemesi {attempt}/{total}..."
+msgstr "Попытка переподключения {attempt}/{total}..."
+
+msgid "Yeniden bağlanıldı: {station_name}"
+msgstr "Переподключено: {station_name}"
+
+msgid "Yerel veritabanı hatası: {error}"
+msgstr "Ошибка локальной базы данных: {error}"
+
+msgid "Zamanlanmış görev başlatıldı"
+msgstr "Запланированная задача запущена"
+
+msgid "Çalışan istasyon bulunamadı."
+msgstr "Рабочие станции не найдены."
+
+msgid "Çar"
+msgstr "Ср"
+
+msgid "Özel"
+msgstr "Пользовательский"
+
+msgid "Özel Ekolayzır Ayarları"
+msgstr "Настройка пользовательского эквалайзера"
+
+msgid "Özel ekolayzırı ayarla..."
+msgstr "Настроить пользовательский..."
+
+msgid "İstasyon playlist'ten silindi"
+msgstr "Станция удалена из плейлиста"
+
+msgid "İstasyon yükleme hatası (tüm sunucular denendi)."
+msgstr "Ошибка загрузки станций (проверены все серверы)."
+
+msgid "İstasyon yükleme hatası: {error}"
+msgstr "Ошибка загрузки станций: {error}"
+
+msgid "İstasyon çalışmazsa otomatik olarak sonrakine geç"
+msgstr "Автоматически переключаться на следующую станцию при ошибке"
+
+msgid "İstasyon çalışmıyor, sonraki istasyona geçiliyor..."
+msgstr "Станция не работает, переключение на следующую..."
+
+msgid "Радио"
+msgstr "Радио"
+
+msgid "Ekolayzır"
+msgstr "Эквалайзер"
+
+msgid "Ekolayzır...	%s"
+msgstr "Эквалайзер...	%s"
+
+msgid "Parça geçmişi"
+msgstr "История треков"
+
+msgid "Parça geçmişi limiti:"
+msgstr "Лимит истории треков:"
+
+msgid "Parça geçmişini etkinleştir"
+msgstr "Включить историю треков"
+
+msgid "Parçalara göre kaydet (meta verilere göre)"
+msgstr "Разделять запись по трекам (по метаданным)"
+
+msgid "Sistem tepsisine küçült"
+msgstr "Сворачивать в системный трей"
+
+msgid "Yumuşak ses geçişi (Fade-in / Fade-out)"
+msgstr "Плавное изменение громкости (Fade-in / Fade-out)"
+
+msgid "Yumuşak ses geçişi"
+msgstr "Плавное изменение громкости"
+
+msgid "Ada göre (A-Z)"
+msgstr "По названию (А–Я)"
+
+msgid "Ada göre (Z-A)"
+msgstr "По названию (Я–А)"
+
+msgid "Ada göre sıralandı (A-Z)"
+msgstr "Отсортировано по названию (А–Я)"
+
+msgid "Ada göre sıralandı (Z-A)"
+msgstr "Отсортировано по названию (Я–А)"
+
+msgid "Aşağı"
+msgstr "Вниз"
+
+msgid "Bit hızına göre"
+msgstr "По битрейту"
+
+msgid "Bit hızına göre sıralandı"
+msgstr "Отсортировано по битрейту"
+
+msgid "Bölüm sırası"
+msgstr "Порядок разделов"
+
+msgid "Bölüm sırasını düzenle..."
+msgstr "Настроить порядок разделов..."
+
+msgid "Bölümleri yukarı veya aşağı taşıyın:"
+msgstr "Перемещайте разделы вверх или вниз:"
+
+msgid "Filtre temizlendi"
+msgstr "Фильтр сброшен"
+
+msgid "Filtrelenecek istasyon listesi boş"
+msgstr "Список станций для фильтрации пуст"
+
+msgid "Listeyi filtrele"
+msgstr "Фильтр списка"
+
+msgid "Listeyi filtrele...	%s"
+msgstr "Фильтр списка...	%s"
+
+msgid "Popülerliğe göre"
+msgstr "По популярности"
+
+msgid "Popülerliğe göre sıralandı"
+msgstr "Отсортировано по популярности"
+
+msgid "Rastgele istasyon	%s"
+msgstr "Случайная станция	%s"
+
+msgid "Rastgele istasyon (dünya turu)"
+msgstr "Случайная станция (по миру)"
+
+msgid "Rastgele istasyon aranıyor..."
+msgstr "Поиск случайной станции..."
+
+msgid "Rastgele istasyon bulunamadı."
+msgstr "Случайная станция не найдена."
+
+msgid "Rastgele istasyon hatası: {error}"
+msgstr "Ошибка случайной станции: {error}"
+
+msgid "Rastgele ülke: {country}"
+msgstr "Случайная страна: {country}"
+
+msgid "Ses seviyesini dengele"
+msgstr "Выравнивание громкости"
+
+msgid "Sıralama"
+msgstr "Сортировка"
+
+msgid "Varsayılan sıralama"
+msgstr "Сортировка по умолчанию"
+
+msgid "Yukarı"
+msgstr "Вверх"
+
+msgid "{count} istasyon bulundu"
+msgstr "Найдено станций: {count}"
+
+msgid "{section} taşındı"
+msgstr "Раздел перемещён: {section}"
+
+msgid "Çalma Listeleri"
+msgstr "Плейлисты"
+
+msgid "İstasyon adı, ülke veya tür girin (temizlemek için boş bırakın):"
+msgstr "Введите название, страну или жанр (оставьте пустым для сброса):"
+
+msgid "İstasyon listesini filtrele"
+msgstr "Фильтр списка станций"
+
+msgid "Şarkıyı Google'da ara"
+msgstr "Найти трек в Google"
+
+msgid "Şarkıyı YouTube'da ara"
+msgstr "Найти трек в YouTube"
+
+msgid "Açılışta güncellemeleri otomatik kontrol et"
+msgstr "Автоматически проверять обновления при запуске"
+
+msgid "Kanallar:"
+msgstr "Каналы:"
+
+msgid "Mono"
+msgstr "Моно"
+
+msgid "Stereo"
+msgstr "Стерео"
+
+msgid "Örnekleme Hızı:"
+msgstr "Частота дискретизации:"
+
+msgid "Birden fazla kopya çalıştırmaya izin ver"
+msgstr "Разрешить запуск нескольких копий программы"
+
+msgid "Ekran okuyucu seslendirmesini etkinleştir"
+msgstr "Включить озвучивание экранным диктором"
+
+msgid "Erişilebilirlik"
+msgstr "Доступность"
+
+msgid "Hatalar ve uyarılar"
+msgstr "Ошибки и предупреждения"
+
+msgid "Liste işlemleri, filtreleme, sıralama ve kısayollar"
+msgstr "Действия со списком, фильтр, сортировка и горячие клавиши"
+
+msgid "Oynatma ve bağlantı durumu"
+msgstr "Статус воспроизведения и подключения"
+
+msgid "Program zaten çalışıyor."
+msgstr "Программа уже запущена."
+
+msgid "API anahtarı boş"
+msgstr "API-ключ не указан"
+
+msgid "Google Gemini API Anahtarı:"
+msgstr "API-ключ Google Gemini:"
+
+msgid "Google Gemini yapay zeka aramasını etkinleştir"
+msgstr "Включить поиск через ИИ Google Gemini"
+
+msgid "Lütfen Ayarlar -> Yapay Zeka sekmesinden Google Gemini API anahtarınızı girin."
+msgstr "Пожалуйста, введите API-ключ Google Gemini в Настройках на вкладке «ИИ»."
+
+msgid "Model:"
+msgstr "Модель:"
+
+msgid "Modelleri getir"
+msgstr "Получить модели"
+
+msgid "Ne dinlemek istediğinizi yazın (ör. gece çalışması için sakin caz):"
+msgstr "Напишите, что хотите послушать (например, спокойный джаз для ночной работы):"
+
+msgid "Ruh hali veya tür yazın (ör. sakin müzik, haber, rock, 80s):"
+msgstr "Введите настроение или жанр (например, спокойная музыка, новости, рок, 80-е):"
+
+msgid "Ruh haline göre akıllı aramayı etkinleştir"
+msgstr "Включить умный поиск по настроению"
+
+msgid "Ruh haline göre ara"
+msgstr "Поиск по настроению"
+
+msgid "Ruh haline göre ara..."
+msgstr "Поиск по настроению..."
+
+msgid "Uygun model bulunamadı."
+msgstr "Подходящие модели не найдены."
+
+msgid "Yapay Zeka"
+msgstr "ИИ"
+
+msgid "Yapay zeka ile istasyon bul"
+msgstr "Найти станции через ИИ"
+
+msgid "Yapay zeka ile istasyon bul..."
+msgstr "Найти станции через ИИ..."
+
+msgid "Yapay zeka istasyon arıyor..."
+msgstr "ИИ подбирает станции..."
+
+msgid "{count} model yüklendi"
+msgstr "Загружено моделей: {count}"
+
+msgid "Önerilen istasyonlar"
+msgstr "Рекомендуемые станции"
+
+msgid "Önerilen istasyonlar hazırlanıyor..."
+msgstr "Подготовка рекомендаций..."
+
+msgid "Önerilen istasyonları göster"
+msgstr "Показывать рекомендуемые станции"
+
+msgid "İstasyonlar aranıyor..."
+msgstr "Поиск станций..."
+
+msgid "Yapay zeka sunucusu yoğun, yerel arama kullanıldı."
+msgstr "Сервер ИИ перегружен, использован локальный поиск."
+
+msgid "Yapay zeka sunucusu şu anda yoğun (HTTP {code})."
+msgstr "Сервер ИИ сейчас перегружен (HTTP {code})."
+
+msgid "Yapay zeka yanıt vermedi."
+msgstr "ИИ не ответил."
+
+msgid "Etiketler"
+msgstr "Теги"
+
+msgid "Yapay zeka ile istasyon bul...	%s"
+msgstr "Найти станции через ИИ...	%s"
+
+msgid "Ağaç menüsü sırası"
+msgstr "Порядок дерева меню"
+
+msgid "Ağaç menüsü sırasını düzenle..."
+msgstr "Настроить порядок дерева меню..."
+
+msgid "Orijinal (kaynak akış)"
+msgstr "Исходное качество (исходный поток)"
+
+msgid "Ülke ve tür adlarını arayüz diline çevir"
+msgstr "Переводить названия стран и жанров на язык интерфейса"
+
+msgid "Sadece favoriler veya çalma listesinde taşınabilir"
+msgstr "Перемещение доступно только в избранном или плейлисте"
+
+msgid "İstasyon yalnızca seçildiği liste içinde taşınabilir"
+msgstr "Станцию можно перемещать только внутри того же списка"
+
+msgid "Günlük kaydını (log) etkinleştir"
+msgstr "Включить запись журнала работы (лог)"

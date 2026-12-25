@@ -1,0 +1,13 @@
+build/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+settings.json
+favorites.json
+favorites.pkl
+github_token.txt
+logs/
+radio_database.json
+*.log
+radio_player.zip

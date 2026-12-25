@@ -1,0 +1,958 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Radio Player Catalog\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "2000s"
+msgstr "2000-е"
+
+msgid "60s"
+msgstr "60-е"
+
+msgid "70s"
+msgstr "70-е"
+
+msgid "80s"
+msgstr "80-е"
+
+msgid "90s"
+msgstr "90-е"
+
+msgid "Afghanistan"
+msgstr "Афганистан"
+
+msgid "Albania"
+msgstr "Албания"
+
+msgid "Algeria"
+msgstr "Алжир"
+
+msgid "American Samoa"
+msgstr "Американское Самоа"
+
+msgid "Andorra"
+msgstr "Андорра"
+
+msgid "Angola"
+msgstr "Ангола"
+
+msgid "Anguilla"
+msgstr "Ангилья"
+
+msgid "Antarctica"
+msgstr "Антарктида"
+
+msgid "Antigua And Barbuda"
+msgstr "Антигуа и Барбуда"
+
+msgid "Argentina"
+msgstr "Аргентина"
+
+msgid "Armenia"
+msgstr "Армения"
+
+msgid "Aruba"
+msgstr "Аруба"
+
+msgid "Ascension And Tristan Da Cunha Saint Helena"
+msgstr "Острова Святой Елены, Вознесения и Тристан-да-Кунья"
+
+msgid "Australia"
+msgstr "Австралия"
+
+msgid "Austria"
+msgstr "Австрия"
+
+msgid "Azerbaijan"
+msgstr "Азербайджан"
+
+msgid "Bahrain"
+msgstr "Бахрейн"
+
+msgid "Bangladesh"
+msgstr "Бангладеш"
+
+msgid "Barbados"
+msgstr "Барбадос"
+
+msgid "Belarus"
+msgstr "Беларусь"
+
+msgid "Belgium"
+msgstr "Бельгия"
+
+msgid "Belize"
+msgstr "Белиз"
+
+msgid "Benin"
+msgstr "Бенин"
+
+msgid "Bermuda"
+msgstr "Бермуды"
+
+msgid "Bhutan"
+msgstr "Бутан"
+
+msgid "Bolivarian Republic Of Venezuela"
+msgstr "Венесуэла"
+
+msgid "Bolivia"
+msgstr "Боливия"
+
+msgid "Bonaire"
+msgstr "Бонайре"
+
+msgid "Bosnia And Herzegovina"
+msgstr "Босния и Герцеговина"
+
+msgid "Botswana"
+msgstr "Ботсвана"
+
+msgid "Brazil"
+msgstr "Бразилия"
+
+msgid "British Indian Ocean Territory"
+msgstr "Британская территория в Индийском океане"
+
+msgid "British Virgin Islands"
+msgstr "Британские Виргинские острова"
+
+msgid "Brunei Darussalam"
+msgstr "Бруней"
+
+msgid "Bulgaria"
+msgstr "Болгария"
+
+msgid "Burkina Faso"
+msgstr "Буркина-Фасо"
+
+msgid "Burundi"
+msgstr "Бурунди"
+
+msgid "Cabo Verde"
+msgstr "Кабо-Верде"
+
+msgid "Cambodia"
+msgstr "Камбоджа"
+
+msgid "Cameroon"
+msgstr "Камерун"
+
+msgid "Canada"
+msgstr "Канада"
+
+msgid "Chad"
+msgstr "Чад"
+
+msgid "Chile"
+msgstr "Чили"
+
+msgid "China"
+msgstr "Китай"
+
+msgid "Christmas Island"
+msgstr "Остров Рождества"
+
+msgid "Colombia"
+msgstr "Колумбия"
+
+msgid "Costa Rica"
+msgstr "Коста-Рика"
+
+msgid "Coted Ivoire"
+msgstr "Кот-д’Ивуар"
+
+msgid "Croatia"
+msgstr "Хорватия"
+
+msgid "Cuba"
+msgstr "Куба"
+
+msgid "Curacao"
+msgstr "Кюрасао"
+
+msgid "Cyprus"
+msgstr "Кипр"
+
+msgid "Czechia"
+msgstr "Чехия"
+
+msgid "Denmark"
+msgstr "Дания"
+
+msgid "Djibouti"
+msgstr "Джибути"
+
+msgid "Dominica"
+msgstr "Доминика"
+
+msgid "Dutch Part Sint Maarten"
+msgstr "Синт-Мартен"
+
+msgid "Ecuador"
+msgstr "Эквадор"
+
+msgid "Egypt"
+msgstr "Египет"
+
+msgid "El Salvador"
+msgstr "Сальвадор"
+
+msgid "Eritrea"
+msgstr "Эритрея"
+
+msgid "Estonia"
+msgstr "Эстония"
+
+msgid "Eswatini"
+msgstr "Эсватини"
+
+msgid "Ethiopia"
+msgstr "Эфиопия"
+
+msgid "Fiji"
+msgstr "Фиджи"
+
+msgid "Finland"
+msgstr "Финляндия"
+
+msgid "France"
+msgstr "Франция"
+
+msgid "French Guiana"
+msgstr "Французская Гвиана"
+
+msgid "French Polynesia"
+msgstr "Французская Полинезия"
+
+msgid "Gabon"
+msgstr "Габон"
+
+msgid "Georgia"
+msgstr "Грузия"
+
+msgid "Germany"
+msgstr "Германия"
+
+msgid "Ghana"
+msgstr "Гана"
+
+msgid "Gibraltar"
+msgstr "Гибралтар"
+
+msgid "Greece"
+msgstr "Греция"
+
+msgid "Greenland"
+msgstr "Гренландия"
+
+msgid "Grenada"
+msgstr "Гренада"
+
+msgid "Guadeloupe"
+msgstr "Гваделупа"
+
+msgid "Guam"
+msgstr "Гуам"
+
+msgid "Guatemala"
+msgstr "Гватемала"
+
+msgid "Guernsey"
+msgstr "Гернси"
+
+msgid "Guinea"
+msgstr "Гвинея"
+
+msgid "Guinea Bissau"
+msgstr "Гвинея-Бисау"
+
+msgid "Guyana"
+msgstr "Гайана"
+
+msgid "Haiti"
+msgstr "Гаити"
+
+msgid "Honduras"
+msgstr "Гондурас"
+
+msgid "Hong Kong"
+msgstr "Гонконг"
+
+msgid "Hungary"
+msgstr "Венгрия"
+
+msgid "Iceland"
+msgstr "Исландия"
+
+msgid "India"
+msgstr "Индия"
+
+msgid "Indonesia"
+msgstr "Индонезия"
+
+msgid "Iraq"
+msgstr "Ирак"
+
+msgid "Ireland"
+msgstr "Ирландия"
+
+msgid "Islamic Republic Of Iran"
+msgstr "Иран"
+
+msgid "Isle Of Man"
+msgstr "Остров Мэн"
+
+msgid "Israel"
+msgstr "Израиль"
+
+msgid "Italy"
+msgstr "Италия"
+
+msgid "Jamaica"
+msgstr "Ямайка"
+
+msgid "Japan"
+msgstr "Япония"
+
+msgid "Jersey"
+msgstr "Джерси"
+
+msgid "Jordan"
+msgstr "Иордания"
+
+msgid "Kazakhstan"
+msgstr "Казахстан"
+
+msgid "Kenya"
+msgstr "Кения"
+
+msgid "Kiribati"
+msgstr "Кирибати"
+
+msgid "Kosovo"
+msgstr "Косово"
+
+msgid "Kuwait"
+msgstr "Кувейт"
+
+msgid "Kyrgyzstan"
+msgstr "Киргизия"
+
+msgid "Latvia"
+msgstr "Латвия"
+
+msgid "Lebanon"
+msgstr "Ливан"
+
+msgid "Lesotho"
+msgstr "Лесото"
+
+msgid "Liberia"
+msgstr "Либерия"
+
+msgid "Libya"
+msgstr "Ливия"
+
+msgid "Liechtenstein"
+msgstr "Лихтенштейн"
+
+msgid "Lithuania"
+msgstr "Литва"
+
+msgid "Luxembourg"
+msgstr "Люксембург"
+
+msgid "Macao"
+msgstr "Макао"
+
+msgid "Madagascar"
+msgstr "Мадагаскар"
+
+msgid "Malawi"
+msgstr "Малави"
+
+msgid "Malaysia"
+msgstr "Малайзия"
+
+msgid "Maldives"
+msgstr "Мальдивы"
+
+msgid "Mali"
+msgstr "Мали"
+
+msgid "Malta"
+msgstr "Мальта"
+
+msgid "Martinique"
+msgstr "Мартиника"
+
+msgid "Mauritania"
+msgstr "Мавритания"
+
+msgid "Mauritius"
+msgstr "Маврикий"
+
+msgid "Mayotte"
+msgstr "Майотта"
+
+msgid "Mexico"
+msgstr "Мексика"
+
+msgid "Monaco"
+msgstr "Монако"
+
+msgid "Mongolia"
+msgstr "Монголия"
+
+msgid "Montenegro"
+msgstr "Черногория"
+
+msgid "Montserrat"
+msgstr "Монтсеррат"
+
+msgid "Morocco"
+msgstr "Марокко"
+
+msgid "Mozambique"
+msgstr "Мозамбик"
+
+msgid "Myanmar"
+msgstr "Мьянма"
+
+msgid "Namibia"
+msgstr "Намибия"
+
+msgid "Nauru"
+msgstr "Науру"
+
+msgid "Nepal"
+msgstr "Непал"
+
+msgid "New Caledonia"
+msgstr "Новая Каледония"
+
+msgid "New Zealand"
+msgstr "Новая Зеландия"
+
+msgid "Nicaragua"
+msgstr "Никарагуа"
+
+msgid "Nigeria"
+msgstr "Нигерия"
+
+msgid "Niue"
+msgstr "Ниуэ"
+
+msgid "Norway"
+msgstr "Норвегия"
+
+msgid "Oman"
+msgstr "Оман"
+
+msgid "Pakistan"
+msgstr "Пакистан"
+
+msgid "Palau"
+msgstr "Палау"
+
+msgid "Panama"
+msgstr "Панама"
+
+msgid "Papua New Guinea"
+msgstr "Папуа — Новая Гвинея"
+
+msgid "Paraguay"
+msgstr "Парагвай"
+
+msgid "Peru"
+msgstr "Перу"
+
+msgid "Poland"
+msgstr "Польша"
+
+msgid "Portugal"
+msgstr "Португалия"
+
+msgid "Puerto Rico"
+msgstr "Пуэрто-Рико"
+
+msgid "Qatar"
+msgstr "Катар"
+
+msgid "Republic Of North Macedonia"
+msgstr "Северная Македония"
+
+msgid "Reunion"
+msgstr "Реюньон"
+
+msgid "Romania"
+msgstr "Румыния"
+
+msgid "Rwanda"
+msgstr "Руанда"
+
+msgid "Saint Kitts And Nevis"
+msgstr "Сент-Китс и Невис"
+
+msgid "Saint Lucia"
+msgstr "Сент-Люсия"
+
+msgid "Saint Pierre And Miquelon"
+msgstr "Сен-Пьер и Микелон"
+
+msgid "Saint Vincent And The Grenadines"
+msgstr "Сент-Винсент и Гренадины"
+
+msgid "Samoa"
+msgstr "Самоа"
+
+msgid "San Marino"
+msgstr "Сан-Марино"
+
+msgid "Saudi Arabia"
+msgstr "Саудовская Аравия"
+
+msgid "Senegal"
+msgstr "Сенегал"
+
+msgid "Serbia"
+msgstr "Сербия"
+
+msgid "Seychelles"
+msgstr "Сейшельские Острова"
+
+msgid "Sierra Leone"
+msgstr "Сьерра-Леоне"
+
+msgid "Singapore"
+msgstr "Сингапур"
+
+msgid "Slovakia"
+msgstr "Словакия"
+
+msgid "Slovenia"
+msgstr "Словения"
+
+msgid "Somalia"
+msgstr "Сомали"
+
+msgid "South Africa"
+msgstr "ЮАР"
+
+msgid "South Sudan"
+msgstr "Южный Судан"
+
+msgid "Spain"
+msgstr "Испания"
+
+msgid "Sri Lanka"
+msgstr "Шри-Ланка"
+
+msgid "State Of Palestine"
+msgstr "Палестина"
+
+msgid "Suriname"
+msgstr "Суринам"
+
+msgid "Sweden"
+msgstr "Швеция"
+
+msgid "Switzerland"
+msgstr "Швейцария"
+
+msgid "Syrian Arab Republic"
+msgstr "Сирия"
+
+msgid "Taiwan, Republic Of China"
+msgstr "Тайвань"
+
+msgid "Tajikistan"
+msgstr "Таджикистан"
+
+msgid "Thailand"
+msgstr "Таиланд"
+
+msgid "The Bahamas"
+msgstr "Багамские Острова"
+
+msgid "The Cayman Islands"
+msgstr "Каймановы Острова"
+
+msgid "The Central African Republic"
+msgstr "Центральноафриканская Республика"
+
+msgid "The Cocos Keeling Islands"
+msgstr "Кокосовые Острова"
+
+msgid "The Comoros"
+msgstr "Коморы"
+
+msgid "The Congo"
+msgstr "Республика Конго"
+
+msgid "The Cook Islands"
+msgstr "Острова Кука"
+
+msgid "The Democratic Peoples Republic Of Korea"
+msgstr "КНДР (Северная Корея)"
+
+msgid "The Democratic Republic Of The Congo"
+msgstr "ДР Конго"
+
+msgid "The Dominican Republic"
+msgstr "Доминиканская Республика"
+
+msgid "The Falkland Islands Malvinas"
+msgstr "Фолклендские Острова"
+
+msgid "The Faroe Islands"
+msgstr "Фарерские Острова"
+
+msgid "The French Southern Territories"
+msgstr "Французские Южные территории"
+
+msgid "The Gambia"
+msgstr "Гамбия"
+
+msgid "The Holy See"
+msgstr "Ватикан"
+
+msgid "The Lao Peoples Democratic Republic"
+msgstr "Лаос"
+
+msgid "The Marshall Islands"
+msgstr "Маршалловы Острова"
+
+msgid "The Netherlands"
+msgstr "Нидерланды"
+
+msgid "The Niger"
+msgstr "Нигер"
+
+msgid "The Philippines"
+msgstr "Филиппины"
+
+msgid "The Republic Of Korea"
+msgstr "Республика Корея (Южная Корея)"
+
+msgid "The Republic Of Moldova"
+msgstr "Молдова"
+
+msgid "The Russian Federation"
+msgstr "Россия"
+
+msgid "The Sudan"
+msgstr "Судан"
+
+msgid "The Turks And Caicos Islands"
+msgstr "Тёркс и Кайкос"
+
+msgid "The United Arab Emirates"
+msgstr "ОАЭ"
+
+msgid "The United Kingdom Of Great Britain And Northern Ireland"
+msgstr "Великобритания"
+
+msgid "The United States Minor Outlying Islands"
+msgstr "Внешние малые острова США"
+
+msgid "The United States Of America"
+msgstr "США"
+
+msgid "Togo"
+msgstr "Того"
+
+msgid "Tonga"
+msgstr "Тонга"
+
+msgid "Trinidad And Tobago"
+msgstr "Тринидад и Тобаго"
+
+msgid "Tunisia"
+msgstr "Тунис"
+
+msgid "Turkiye"
+msgstr "Турция"
+
+msgid "Turkmenistan"
+msgstr "Туркменистан"
+
+msgid "Tuvalu"
+msgstr "Тувалу"
+
+msgid "Türkiye"
+msgstr "Турция"
+
+msgid "US Virgin Islands"
+msgstr "Виргинские Острова (США)"
+
+msgid "Uganda"
+msgstr "Уганда"
+
+msgid "Ukraine"
+msgstr "Украина"
+
+msgid "United Republic Of Tanzania"
+msgstr "Танзания"
+
+msgid "Uruguay"
+msgstr "Уругвай"
+
+msgid "Uzbekistan"
+msgstr "Узбекистан"
+
+msgid "Vanuatu"
+msgstr "Вануату"
+
+msgid "Vietnam"
+msgstr "Вьетнам"
+
+msgid "Wallis And Futuna"
+msgstr "Уоллис и Футуна"
+
+msgid "Yemen"
+msgstr "Йемен"
+
+msgid "Zambia"
+msgstr "Замбия"
+
+msgid "Zimbabwe"
+msgstr "Зимбабве"
+
+msgid "acoustic"
+msgstr "Акустика"
+
+msgid "adult"
+msgstr "Для взрослых"
+
+msgid "adult contemporary"
+msgstr "Взрослая современная музыка"
+
+msgid "african"
+msgstr "Африканская музыка"
+
+msgid "alternative"
+msgstr "Альтернатива"
+
+msgid "ambient"
+msgstr "Эмбиент"
+
+msgid "arabic"
+msgstr "Арабская музыка"
+
+msgid "asian"
+msgstr "Азиатская музыка"
+
+msgid "blues"
+msgstr "Блюз"
+
+msgid "bollywood"
+msgstr "Болливуд"
+
+msgid "chillout"
+msgstr "Чилаут"
+
+msgid "christian"
+msgstr "Христианская музыка"
+
+msgid "christmas"
+msgstr "Рождественская музыка"
+
+msgid "classic hits"
+msgstr "Классические хиты"
+
+msgid "classic rock"
+msgstr "Классический рок"
+
+msgid "classical"
+msgstr "Классика"
+
+msgid "community radio"
+msgstr "Общественное радио"
+
+msgid "contemporary"
+msgstr "Современная музыка"
+
+msgid "country"
+msgstr "Кантри"
+
+msgid "dance"
+msgstr "Танцевальная музыка"
+
+msgid "deep house"
+msgstr "Дип-хаус"
+
+msgid "disco"
+msgstr "Диско"
+
+msgid "easy listening"
+msgstr "Лёгкая музыка"
+
+msgid "electronic"
+msgstr "Электроника"
+
+msgid "folk"
+msgstr "Фолк"
+
+msgid "funk"
+msgstr "Фанк"
+
+msgid "gospel"
+msgstr "Госпел"
+
+msgid "hard rock"
+msgstr "Хард-рок"
+
+msgid "hip hop"
+msgstr "Хип-хоп"
+
+msgid "hits"
+msgstr "Хиты"
+
+msgid "house"
+msgstr "Хаус"
+
+msgid "indie"
+msgstr "Инди"
+
+msgid "instrumental"
+msgstr "Инструментальная музыка"
+
+msgid "irish"
+msgstr "Ирландская музыка"
+
+msgid "islamic"
+msgstr "Исламское радио"
+
+msgid "japanese"
+msgstr "Японская музыка"
+
+msgid "jazz"
+msgstr "Джаз"
+
+msgid "jewish"
+msgstr "Еврейская музыка"
+
+msgid "korean"
+msgstr "Корейская музыка"
+
+msgid "latin"
+msgstr "Латино"
+
+msgid "lofi"
+msgstr "Лоу-фай (Lo-Fi)"
+
+msgid "lounge"
+msgstr "Лаунж"
+
+msgid "love"
+msgstr "Романтика"
+
+msgid "meditation"
+msgstr "Медитация"
+
+msgid "metal"
+msgstr "Метал"
+
+msgid "minimal"
+msgstr "Минимал"
+
+msgid "nature"
+msgstr "Звуки природы"
+
+msgid "news"
+msgstr "Новости"
+
+msgid "oldies"
+msgstr "Ретро / Старые хиты"
+
+msgid "opera"
+msgstr "Опера"
+
+msgid "polish"
+msgstr "Польская музыка"
+
+msgid "pop"
+msgstr "Поп"
+
+msgid "portuguese"
+msgstr "Португальская музыка"
+
+msgid "public radio"
+msgstr "Общественное радио"
+
+msgid "punk"
+msgstr "Панк"
+
+msgid "rap"
+msgstr "Рэп"
+
+msgid "reggae"
+msgstr "Регги"
+
+msgid "retro"
+msgstr "Ретро"
+
+msgid "rnb"
+msgstr "R&B"
+
+msgid "rock"
+msgstr "Рок"
+
+msgid "russian"
+msgstr "Русская музыка"
+
+msgid "salsa"
+msgstr "Сальса"
+
+msgid "smooth jazz"
+msgstr "Смус-джаз"
+
+msgid "soul"
+msgstr "Соул"
+
+msgid "soundtrack"
+msgstr "Саундтреки"
+
+msgid "spanish"
+msgstr "Испанская музыка"
+
+msgid "sports"
+msgstr "Спорт"
+
+msgid "swing"
+msgstr "Свинг"
+
+msgid "talk"
+msgstr "Разговорное радио"
+
+msgid "tango"
+msgstr "Танго"
+
+msgid "techno"
+msgstr "Техно"
+
+msgid "top 40"
+msgstr "Топ 40"
+
+msgid "trance"
+msgstr "Транс"
+
+msgid "tropical"
+msgstr "Тропическая музыка"
+
+msgid "turkish"
+msgstr "Турецкая музыка"
+
+msgid "urban"
+msgstr "Урбан"
+
+msgid "variety"
+msgstr "Разное"
+
+msgid "world"
+msgstr "Музыка мира"

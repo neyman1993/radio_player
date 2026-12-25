@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radio Player Yardım</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; background-color: #f4f4f4; color:#222; }
+    h1, h2, h3 { color: #333; margin-top: 22px; }
+    ul, ol { margin: 10px 0; padding-left: 22px; }
+    li { margin: 6px 0; }
+    code { background-color: #e8e8e8; padding: 2px 4px; border-radius: 4px; }
+    .note { background: #fff; border-left: 4px solid #888; padding: 10px 12px; margin: 12px 0; }
+  </style>
+</head>
+<body>
+
+<h1>Radio Player Yardım</h1>
+
+<h2>Uygulama Hakkında</h2>
+<p>
+  Radio Player, görme engelli kullanıcılar için erişilebilir bir internet radyo uygulamasıdır.
+  Uygulama Azerbaycanca, İngilizce, Rusça ve Türkçe dillerini destekler.
+  Uygulama, yapay zekâ desteğiyle Neyman Agayev tarafından geliştirilmiştir.
+</p>
+
+<h2>Erişilebilirlik</h2>
+<p>Program NVDA ekran okuyucu ile tamamen erişilebilirdir. JAWS desteği test edilmemiştir.</p>
+
+<h2>Ana Pencere</h2>
+<p>Ana pencere bir ağaç yapısıdır. Aşağıdaki bölümleri görebilirsiniz:</p>
+<ul>
+  <li><strong>Favori istasyonlar</strong></li>
+  <li><strong>Son dinlenenler</strong> (Ayarlardan etkinleştirilir)</li>
+  <li><strong>Parça geçmişi</strong> (Ayarlardan etkinleştirilir; yayında çalan şarkıları istasyon ve saat bilgisiyle saklar)</li>
+  <li><strong>Radyo istasyonlarım</strong></li>
+  <li><strong>Ülkeler</strong></li>
+  <li><strong>Türler</strong></li>
+  <li><strong>Popüler istasyonlar</strong></li>
+</ul>
+<p>
+  İstediğiniz kategoriyi seçip <strong>Enter</strong> tuşuna basarak istasyonları görüntüleyebilirsiniz.
+  “Favoriler”, “Son dinlenenler” veya “Parça geçmişi” bölümündeyseniz istasyonlar otomatik olarak yüklenir.
+  Ağaçtaki ana bölümlerin sırasını Ayarlar'dan (<em>Ağaç menüsü sırasını düzenle...</em>) veya doğrudan ağaç üzerinde <strong>Alt + Yukarı / Aşağı</strong> tuşlarıyla değiştirebilirsiniz.
+</p>
+
+<h3>Türler</h3>
+<p>
+  Türler bölümünde, istasyonları türe göre filtreleyebilirsiniz.
+  Not: Türler etiketlere göre topluluk tarafından oluşturulur; hatalar/eksikler olabilir.
+</p>
+
+<h3>Radyo istasyonlarım</h3>
+<p>
+  <code>playlist</code> klasörüne <code>.m3u</code> dosyaları eklediğinizde
+  ağaç yapısında <strong>Radyo istasyonlarım</strong> bölümü görünür.
+</p>
+<div class="note">
+  <strong>Önemli:</strong> Her istasyon için ayrı bir <code>.m3u</code> dosyası oluşturmanız önerilmez.
+  Daha iyi yöntem: gerekli istasyonları tek bir dosyada toplamak.
+  Klasörde <code>.m3u</code> dosyası yoksa “Radyo istasyonlarım” bölümü görünmez.
+</div>
+<p>
+  <strong>Not:</strong> TV oynatma listeleri (<code>.m3u</code>) açılabilir; ancak yalnızca ses oynatılır.
+</p>
+
+<h2>Radyo Arama</h2>
+<p>Radyo istasyonlarını şu kriterlere göre arayabilirsiniz:</p>
+<ul>
+  <li>Tüm kategorilerde</li>
+  <li>Türlere göre</li>
+  <li>Ülkelere göre</li>
+</ul>
+<p>
+  Varsayılan olarak arama sonuçlarında 50 istasyon gösterilir.
+  Eğer 50’den fazla istasyon bulunursa “Daha fazla yükle” düğmesi görünür.
+  Ayarlardan arama sonucu limiti 50, 100, 150, 200, 250 veya 500 olarak değiştirilebilir.
+  <strong>Önemli:</strong> Arama limiti, ülkeler ve türler ağacında gösterilen istasyonları etkilemez;
+  bu bölümlerde tüm istasyonlar yüklenir.
+</p>
+<p>
+  <strong>Listeyi filtrele (<code>Ctrl + Shift + F</code>):</strong> açık olan istasyon listesinde (örneğin yüzlerce istasyon içeren bir ülke veya tür içinde) ad, ülke veya etikete göre hızlıca arama/daraltma yapar; <code>Esc</code> tuşu filtreyi temizleyip tam listeye döndürür.
+</p>
+
+<h2>Oynatma Kontrolleri</h2>
+<p>Uygulamada aşağıdaki oynatma kontrolleri bulunur:</p>
+<ul>
+  <li>Önceki istasyon</li>
+  <li>Sonraki istasyon</li>
+  <li>Oynat / Duraklat</li>
+  <li>Ses seviyesi</li>
+</ul>
+<p>
+  Ayrıca «Araçlar» menüsünde <strong>Ekolayzır</strong> (<code>Ctrl + Shift + E</code>, hazır profiller ve 10 bantlı Özel ayar), <strong>Rastgele istasyon</strong> (<code>F5</code>, rastgele bir ülkeden rastgele istasyon açar) ve <strong>Sıralama</strong> (Varsayılan, A-Z, Z-A, Popülerlik, Bit hızı) seçenekleri bulunur.
+</p>
+
+<h2>Sistem Tepsisi</h2>
+<ul>
+  <li><strong>Ctrl + Shift + T</strong> → Uygulamayı sistem tepsisine küçült / geri getir</li>
+  <li>
+    Radyo istasyonu meta veri gönderiyorsa,
+    <strong>uygulama simgesinin üzerine gelindiğinde</strong>
+    sistem tepsisinde çalan parça bilgisi görüntülenir
+  </li>
+</ul>
+
+<h2>İçerik Menüsü</h2>
+<p>Her radyo istasyonu için içerik menüsünde şu seçenekler bulunur:</p>
+<ul>
+  <li>Çalan parçanın adını kopyala</li>
+  <li>Parça adını kopyala</li>
+  <li>Favorilere ekle</li>
+  <li>Favorilerden kaldır</li>
+  <li>İstasyon bilgilerini göster</li>
+  <li>Akış URL’sini kopyala</li>
+</ul>
+
+<h2>Ayarlar</h2>
+<p>Ayarlar bölümünde aşağıdaki seçenekler bulunur:</p>
+<ul>
+  <li><strong>Arama limiti</strong>: arama sonuçlarında gösterilecek istasyon sayısı (50, 100, 150, 200, 250 veya 500).</li>
+
+  <li><strong>tekrarlanan istasyonları gizle:</strong>
+    Bu seçenek, tekrarlanan radyo istasyonlarını etkili şekilde gizler.
+    Eğer önemli bir istasyon gizlenirse, bu ayar devre dışı bırakılabilir.
+    tekrarlanan istasyonların kaldırılması yalnızca <strong>ülkeler</strong>, <strong>türler</strong> ve <strong>arama sonuçları</strong> için geçerlidir;
+    <strong>Favoriler</strong> ve kullanıcıya ait oynatma listeleri etkilenmez.
+  </li>
+
+  <li><strong>Arayüz dili</strong>: Azerbaycanca, İngilizce, Rusça veya Türkçe.</li>
+  <li><strong>Ülke ve tür adlarını arayüz diline çevir</strong>: etkinleştirildiğinde ağaç görünümündeki ve istasyon bilgisi penceresindeki ülke ve müzik türü adları seçili arayüz diline çevrilir; işaretli değilse özgün İngilizce adlar gösterilir (varsayılan kapalı).</li>
+
+  <li><strong>Koyu tema</strong>: koyu temayı aç / kapat.</li>
+  <li><strong>Sistem tepsisine küçült</strong>: etkinse pencere küçültüldüğünde sistem tepsisine gizlenir (varsayılan kapalı).</li>
+  <li><strong>Açılışta güncellemeleri otomatik kontrol et</strong>: etkinse program açılırken yeni sürüm kontrolü yapar (varsayılan açık).</li>
+  <li><strong>Birden fazla kopya çalıştırmaya izin ver</strong>: varsayılan kapalıdır (aynı anda ikinci kopyanın açılmasını engeller).</li>
+  <li><strong>Parça geçmişi</strong>: «Parça geçmişi» bölümünü açar ve saklama limitini belirlemenizi sağlar.</li>
+  <li><strong>Ağaç menüsü sırasını düzenle...</strong>: ana ağaçtaki bölümlerin sırasını özelleştirir.</li>
+
+  <li><strong>Oynatma sekmesi</strong>:
+    <ul>
+      <li><strong>Başlatırken son istasyonu otomatik oynat</strong></li>
+      <li><strong>Yayın kesildiğinde otomatik yeniden bağlan</strong> (varsayılan açık) ve <strong>İstasyon çalışmazsa otomatik olarak sonrakine geç</strong></li>
+      <li><strong>Yumuşak ses geçişi</strong> ve <strong>Ses seviyesini dengele</strong></li>
+      <li><strong>Ses çıkış aygıtı</strong>, <strong>Ağ önbelleği (sn)</strong> ve <strong>Ekolayzır</strong></li>
+    </ul>
+  </li>
+
+  <li><strong>Kayıt ayarları</strong>:
+    <ul>
+      <li>Kayıtların kaydedileceği klasörü değiştirebilirsiniz</li>
+      <li><strong>Her radyo istasyonunun kayıtlarını ayrı klasörlerde sakla</strong> (onay kutusu)</li>
+      <li><strong>Parçalara göre kaydet (meta verilere göre)</strong></li>
+      <li>Onay kutusu etkinse, kayıtlar istasyon adıyla kaydedilir</li>
+      <li>Kullanıcı kayıt formatını (yeniden kodlamadan «Orijinal (kaynak akış)» dahil) ve kaliteyi seçebilir</li>
+    </ul>
+  </li>
+
+  <li><strong>Erişilebilirlik sekmesi</strong>:
+    <ul>
+      <li>Ekran okuyucu seslendirmesini genel olarak açıp kapatma ve kategorilere göre (oynatma/bağlantı durumu, hatalar, liste işlemleri) özelleştirme.</li>
+    </ul>
+  </li>
+
+  <li><strong>Kısayol ayarları</strong>:
+    <ul>
+      <li>Tüm kısayollar değiştirilebilir, silinebilir veya varsayılan değerlere sıfırlanabilir</li>
+      <li>Global ve yerel kısayollar kullanım kolaylığı için gruplandırılmıştır</li>
+    </ul>
+  </li>
+
+  <li><strong>Ayarlar penceresinde artık:</strong>
+    <ul>
+      <li><strong>Enter</strong> → Ayarları kaydeder ve pencereyi kapatır</li>
+      <li><strong>Esc</strong> → Değişiklikleri iptal eder ve pencereyi kapatır</li>
+    </ul>
+  </li>
+</ul>
+
+<h2>Zamanlayıcı</h2>
+<ul>
+  <li>Zamanlayıcı penceresi <strong>Alt + T</strong> ile açılır.</li>
+  <li>Süre dolduğunda yapılacak işlem seçilebilir:
+    <ul>
+      <li>Programı kapat</li>
+      <li>Bilgisayarı kapat</li>
+    </ul>
+  </li>
+</ul>
+
+<h2>Klavye Kısayolları</h2>
+<ul>
+  <li><code>F3</code>: Radyo ara.</li>
+  <li><code>F4</code>: Ayarları aç.</li>
+
+  <li><code>Ctrl + Sol / Sağ</code>: Önceki / sonraki istasyon.</li>
+  <li><code>Ctrl + Yukarı / Aşağı</code>: Ses seviyesini artır / azalt.</li>
+  <li><code>Ctrl + Boşluk</code>: Oynat / duraklat.</li>
+
+  <li><code>Ctrl + T</code>: Çalan parçanın adını kopyala.</li>
+  <li><code>Ctrl + U</code>: Akış URL’sini kopyala.</li>
+  <li><code>Ctrl + F</code>: Favorilere ekle / kaldır.</li>
+  <li><code>Ctrl + I</code>: İstasyon bilgilerini göster.</li>
+
+  <li><code>Ctrl + E</code>: İstasyonu düzenle (yalnızca “Favoriler” ve “Radyo istasyonlarım”).</li>
+
+  <li><code>Ctrl + R</code>: Kaydı başlat.</li>
+  <li><code>Ctrl + Shift + R</code>: Kaydı duraklat / devam ettir.</li>
+
+  <li><code>Alt + X</code>: Taşıma işlemini başlat («Favoriler» ve «Benim İstasyonlarım» çalma listelerinde mevcut istasyonu işaretler).</li>
+  <li><code>Alt + V</code>: İşaretlenen istasyonu mevcut konuma yerleştir («Favoriler» ve «Benim İstasyonlarım» içinde).</li>
+  <li><code>Alt + Z</code>: Taşıma işlemini iptal et.</li>
+
+  <li><code>Alt + T</code>: Zamanlayıcı penceresini aç.</li>
+  <li><code>Ctrl + Shift + E</code>: Ekolayzırı aç.</li>
+  <li><code>Ctrl + Shift + F</code>: Açık istasyon listesini filtrele (<code>Esc</code> ile temizle).</li>
+  <li><code>F5</code>: Rastgele bir ülkeden rastgele istasyon aç.</li>
+  <li><code>Alt + Yukarı / Aşağı</code> (ağaç içinde): Ana bölümlerin sırasını değiştir.</li>
+</ul>
+
+<div class="note">
+  <strong>Favorilerde ve çalma listelerinde istasyon taşıma nasıl çalışır?</strong><br>
+  «Favoriler»de veya «Benim İstasyonlarım» altındaki bir çalma listesinde istasyonun üzerindeyken <strong>Alt + X</strong> tuşuna basarak istasyonu işaretleyin.
+  Sonra listede istediğiniz konuma gidin ve <strong>Alt + V</strong> ile oraya yerleştirin.
+  Taşıma işlemine başladıysanız ama vazgeçtiyseniz <strong>Alt + Z</strong> ile iptal edebilirsiniz.
+</div>
+
+<h3>Global kısayollar</h3>
+<ul>
+  <li><code>Alt + Shift + Yukarı / Aşağı</code>: Ses seviyesi değiştir.</li>
+  <li><code>Alt + Shift + Sol / Sağ</code>: İstasyon değiştir.</li>
+  <li><code>Ctrl + Shift + Boşluk</code>: Oynat / duraklat.</li>
+  <li>Multimedya tuşları da global olarak çalışabilir.</li>
+</ul>
+
+
+
+
+<h2>5.0 sürümünde yenilikler</h2>
+<div class="note">
+  <strong>Önemli uyarı:</strong> 5.0 sürümünde ayarlar, favoriler ve geçmiş yeni JSON formatına geçirilmiştir. Eski dosyalar (<code>.pkl</code>) ilk açılışta otomatik olarak içe aktarılıp silinecek şekilde düzenlenmiştir. Güvenli geçiş için her şey düşünülmüş olsa da, her ihtimale karşı favorilerinizin yedeğini almanız veya isterseniz sıfırdan temiz bir kurulum başlatmanız önerilir.
+</div>
+<ol>
+  <li><strong>10 bantlı ekolayzır (<code>Ctrl + Shift + E</code>)</strong>:
+    <ul>
+      <li>Hazır profiller (Pop, Rock, Caz, Klasik, Vokal, Elektronik, Bas Güçlendirme vb.) ve Özel modda manuel ayar;</li>
+      <li>Hem Ayarlar içinde hem de «Araçlar» menüsünden bağımsız pencere olarak kullanılabilir.</li>
+    </ul>
+  </li>
+  <li><strong>Ayarlar'da yeni «Oynatma» sekmesi</strong>:
+    <ul>
+      <li>Ses cihazı, ağ önbelleği, otomatik oynatma ve ekolayzır bu sekmeye taşındı;</li>
+      <li><em>Yayın kesildiğinde otomatik yeniden bağlanma</em> (varsayılan açık) ve sesli önbellekleme / bağlantı kesintisi bildirimleri;</li>
+      <li><em>İstasyon çalışmazsa otomatik olarak sonrakine geçme</em> (varsayılan kapalı);</li>
+      <li><em>Yumuşak ses geçişi</em> (varsayılan kapalı);</li>
+      <li><em>Ses seviyesini dengele</em> (varsayılan kapalı).</li>
+    </ul>
+  </li>
+  <li><strong>Ayarlar'da yeni «Erişilebilirlik» sekmesi</strong>:
+    <ul>
+      <li>Sesli bildirimleri kategorilere göre açıp kapatma (oynatma/bağlantı, hatalar, liste işlemleri) veya tamamen kapatma.</li>
+    </ul>
+  </li>
+  <li><strong>Parça geçmişi</strong>:
+    <ul>
+      <li>Ağaçta isteğe bağlı yeni bölüm (varsayılan kapalı), saklama limiti ayarı ile birlikte. Yayında çalan şarkıları istasyon adı ve saat bilgisiyle kaydeder; beğendiğiniz bir şarkıyı kaçırmamak, içerik menüsünden adını kopyalamak veya o istasyonu yeniden açmak için kullanışlıdır.</li>
+    </ul>
+  </li>
+  <li><strong>Parçalara göre kayıt ve orijinal kalite</strong>:
+    <ul>
+      <li>«Kayıt Ayarları» sekmesinde yayın meta verilerine göre kaydı otomatik parçalara bölme seçeneği ve yeniden kodlama yapmadan radyonun verdiği kalitede kaydeden <strong>«Orijinal (kaynak akış)»</strong> formatı (artık varsayılan olarak seçili) eklendi.</li>
+    </ul>
+  </li>
+  <li><strong>Yeni araçlar ve kısayollar</strong>:
+    <ul>
+      <li><em>Rastgele istasyon</em> (<code>F5</code>) — rastgele bir ülkeden rastgele istasyon açar (<code>Ctrl+F</code>, <code>Ctrl+I</code>, <code>Ctrl+U</code>, <code>Ctrl+T</code> kısayolları o an çalan istasyon için de çalışır);</li>
+      <li><em>Listeyi filtrele</em> (<code>Ctrl + Shift + F</code>, <code>Esc</code> ile temizleme) — açık olan istasyon listesinde (örneğin yüzlerce istasyon içeren bir ülke veya tür içinde) ad, ülke veya etikete göre hızlıca daraltma yapar; <code>Esc</code> tuşu tam listeye geri döndürür;</li>
+      <li><em>Sıralama</em> («Araçlar» menüsünde: Varsayılan, A-Z, Z-A, Popülerlik, Bit hızı — seçili öğe işaretli olarak okunur);</li>
+      <li><em>Ağaç menüsü sırası</em> — ana ağaçtaki bölümleri («Favoriler», «Ülkeler», «Türler» vb.) istediğiniz sıraya iki şekilde dizebilirsiniz: «Ayarlar» içindeki «Yukarı / Aşağı / Sıfırla» düğmeleriyle veya doğrudan ana ağaçta ilgili ana bölümün üzerindeyken <code>Alt + Yukarı / Aşağı</code> ok tuşlarıyla;</li>
+      <li><em>Çalma listelerinde istasyon taşıma</em> — artık yalnızca «Favoriler»de değil, kendi oluşturduğunuz çalma listelerinde («Benim İstasyonlarım») de <code>Alt + X</code>, <code>Alt + V</code> ve <code>Alt + Z</code> kısayollarıyla istasyonların sırasını değiştirebilirsiniz.</li>
+    </ul>
+  </li>
+  <li><strong>AAC/AAC+ desteği ve canlı akış bilgileri</strong>:
+    <ul>
+      <li>AAC/AAC+ akış desteği iyileştirildi; «İstasyon hakkında» penceresinde çalan yayın için oynatma başladıktan sonra gerçek bit hızı, format ve ek teknik bilgiler (örneğin <code>Örnekleme Hızı: 44100 Hz</code> ve <code>Kanallar: Stereo</code>) gösterilir.</li>
+    </ul>
+  </li>
+  <li><strong>Yeni müzik türleri ve ülke/tür adlarının çevirisi</strong>:
+    <ul>
+      <li>Tür listesine 13 yeni popüler tür eklendi (<code>adult contemporary</code>, <code>chillout</code>, <code>classic hits</code>, <code>classic rock</code>, <code>deep house</code>, <code>easy listening</code>, <code>hard rock</code>, <code>lofi</code>, <code>retro</code>, <code>soundtrack</code>, <code>trance</code> vb.);</li>
+      <li>Ayarlar'daki «Genel» sekmesine, ağaç görünümü ve istasyon bilgisi penceresindeki ülke ve tür adlarını arayüz diline çeviren <em>«Ülke ve tür adlarını arayüz diline çevir»</em> seçeneği eklendi (varsayılan kapalı).</li>
+    </ul>
+  </li>
+  <li><strong>Diğer iyileştirmeler ve bileşen güncellemeleri</strong>:
+    <ul>
+      <li>Türlerdeki istasyon sayısı uyuşmazlığı düzeltildi (<code>hidebroken=true</code>);</li>
+      <li>HTTP yönlendirmeleri ve akış açma yeniden denemeleri iyileştirilerek yönlendirmeli istasyonların ilk denemede çalması sağlandı;</li>
+      <li>«Açılışta güncellemeleri otomatik kontrol et» (varsayılan açık), «Sistem tepsisine küçült» ve «Birden fazla kopya çalıştırmaya izin ver» seçenekleri eklendi (diğerleri varsayılan kapalı);</li>
+      <li>Programdan çıkarken panoya kopyalanan metinlerin silinmesi sorunu giderildi;</li>
+      <li>Ses kütüphaneleri ve program bileşenleri güncellendi;</li>
+      <li>Yardımcı kütüphaneler ve bileşenler <code>lib</code> klasöründe toplandı, <code>documents</code> ve <code>locales</code> klasörleri ise <code>radio_player.exe</code> yanına yerleştirildi.</li>
+    </ul>
+  </li>
+</ol>
+
+<h2>4.0 sürümünde yenilikler</h2>
+<ol>
+
+  <li><strong>BASS AAC desteği</strong>:
+    <ul>
+      <li>Akışların düzgün çalışması için <strong>bass_aac.dll</strong> kütüphanesi eklendi</li>
+    </ul>
+  </li>
+
+  <li><strong>Oynatma kararlılığı ve buffer</strong>:
+    <ul>
+      <li>Radyo istasyonlarının oynatma kararlılığı artırıldı</li>
+      <li>Ağ buffer ayarı eklendi</li>
+      <li>Varsayılan değer <strong>3 saniye</strong> olarak ayarlandı</li>
+      <li>Ayarlar üzerinden manuel olarak değiştirilebilir (örneğin 5)</li>
+      <li>Buffer değeri arttıkça başlatma süresi uzar, kesintiler azalır</li>
+      <li>Timeout ve otomatik yeniden bağlanma eklendi</li>
+    </ul>
+  </li>
+
+  <li><strong>Kayıt zamanlayıcı</strong>:
+    <ul>
+      <li><strong>Alt + Shift + R</strong> → görev listesini aç</li>
+      <li>Zamanlayıcıyı açmadan önce bir istasyon listesinde bulunmalısınız:
+        <ul>
+          <li>favoriler</li>
+          <li>çalma listesi</li>
+          <li>tür</li>
+          <li>ülke</li>
+        </ul>
+      </li>
+      <li><strong>Görev ekle</strong> seçildiğinde istasyon listesi açılır</li>
+      <li>Düzenleyicide:
+        <ul>
+          <li>tarih</li>
+          <li>saat</li>
+          <li>süre</li>
+        </ul>
+      </li>
+      <li>Varsayılan süre <strong>0:30</strong></li>
+      <li>Tek sefer veya tekrar seçilip <strong>Kaydet</strong> yapılır</li>
+      <li>Görev listeye eklenir</li>
+    </ul>
+  </li>
+
+  <li><strong>URL açma</strong>:
+    <ul>
+      <li><strong>Alt + U</strong> → bağlantı aç</li>
+      <li>Yapılabilecekler:
+        <ul>
+          <li>oynat</li>
+          <li>favorilere ekle</li>
+          <li>çalma listesine ekle</li>
+          <li>yeni çalma listesi oluştur</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+
+  <li><strong>Çalma listeleri</strong>:
+    <ul>
+      <li>Çalma listesi oluşturma eklendi</li>
+      <li>URL üzerinden istasyon ekleme</li>
+      <li>İstasyon silme:
+        <ul>
+          <li>menü üzerinden</li>
+          <li><strong>Delete</strong> tuşu ile</li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+
+  <li><strong>Dinleme geçmişi</strong>:
+    <ul>
+      <li>Dinlenen istasyonların geçmişi eklendi</li>
+      <li>Tüm istasyonlar otomatik kaydedilir ve <strong>“Son dinlenenler”</strong> bölümünde bulunur</li>
+      <li>Aynı istasyon tekrar eklenmez, listenin başına taşınır</li>
+      <li>Geçmiş açılıp kapatılabilir ve limit belirlenebilir</li>
+    </ul>
+  </li>
+
+  <li><strong>Sesli bildirimler</strong>:
+    <ul>
+      <li><strong>accessible_output2</strong> kütüphanesi eklendi</li>
+    </ul>
+  </li>
+
+  <li><strong>Sınırsız arama</strong>:
+    <ul>
+      <li>Arama ayarlarına <strong>“Sınırsız”</strong> seçeneği eklendi</li>
+      <li>Tüm istasyonlar sınır olmadan yüklenebilir</li>
+      <li><strong>“Daha fazla yükle”</strong> butonuna gerek kalmaz</li>
+    </ul>
+  </li>
+
+  <li><strong>Dil ve lokalizasyon</strong>:
+    <ul>
+      <li>İngilizce dil desteği eklendi</li>
+      <li>Sistem dili otomatik algılanır</li>
+      <li>Desteklenmeyen dilde otomatik olarak İngilizce kullanılır</li>
+    </ul>
+  </li>
+
+<li><strong>Yerel Radio Browser veritabanı</strong>:
+  <ul>
+    <li>Radyo istasyonları için yerel veritabanı kullanma özelliği eklendi.</li>
+    <li>Veritabanı <strong>radio_database.json</strong> dosyasına kaydedilir.</li>
+    <li>Yerel veritabanı etkinleştirildiğinde program ülkeleri, türleri, aramayı ve istasyon listelerini yerel dosyadan alır.</li>
+    <li>Bu özellik özellikle Radio Browser sunucularına bağlantının kararsız veya erişilemez olduğu durumlar için, örneğin Rusya için eklendi.</li>
+    <li>Veritabanı dosyası yoksa program indirme işlemini başlatır ve ayrıntılı bir işlem günlüğü gösterir.</li>
+    <li>Günlükte indirilen istasyon sayısı, bulunan ülke sayısı ve tür sayısı gösterilir.</li>
+    <li>Güncelleme sırasında yeni veritabanı başarıyla indirilmeden eski veritabanı silinmez.</li>
+    <li>Tekrarlanan istasyonları gizleme etkinse, tekrarlar gösterim sırasında gizlenir: ülke, tür, arama ve popüler listelerde ayrı ayrı.</li>
+    <li>İndirme sırasında veritabanı tam olarak kaydedilir, istasyonlar silinmez.</li>
+    <li>Tekrar gizleme kapalıysa tüm veritabanı filtrelenmeden gösterilir.</li>
+    <li>Yerel veritabanını yalnızca sunuculara bağlantı kararsız olduğunda kullanmanız önerilir.</li>
+    <li>Yerel veritabanı kullanıldığında, bir sonraki güncellemeye kadar güncel değişiklikler kaçırılabilir.</li>
+    <li>En yeni ve en güncel istasyonları görmek için normal API modunu kullanmak daha uygundur.</li>
+  </ul>
+</li>
+
+  <li><strong>Düzeltmeler</strong>:
+    <ul>
+      <li>Hatalar giderildi</li>
+      <li>Uygulama kararlılığı artırıldı</li>
+    </ul>
+  </li>
+
+</ol>
+
+<h2>Radio Player 3.2’de Yenilikler</h2>
+
+<ul>
+  <li>
+    <strong>Bazı radyo istasyonlarının kayıt sorunu giderildi.</strong><br>
+    Önceki sürümlerde bazı istasyonlar kaydedilemiyordu. 3.2 sürümünde kayıt düzgün şekilde çalışmaktadır.
+  </li>
+  <li>
+    <strong>Ülkelere göre radyo yükleme sorunu giderildi.</strong><br>
+    Önceden Enter tuşu ile ülke seçildiğinde örneğin 5000 istasyon görünmesine rağmen sadece 1000 istasyon yükleniyordu.
+    Bu sorun giderildi ve artık tüm istasyonlar yüklenmektedir.
+  </li>
+</ul>
+
+  <h2>3.1 sürümünde neler yeni?</h2>
+
+  <ol>
+    <li>
+      <strong>“Radyolarım” bölümünde düzenleme kaydedilmemesi sorunu:</strong>
+      Daha önce bu bölümdeki radyolar düzenlendiğinde (ad veya bağlantı değiştirildiğinde),
+      uygulama kapatılıp yeniden açıldığında yapılan değişiklikler kayboluyordu.
+      Bu hata giderildi ve artık yapılan tüm düzenlemeler kalıcı olarak kaydedilmektedir.
+    </li>
+
+    <li>
+      <strong>“Radyolarım” bölümünde kayıt alma:</strong>
+      Kullanıcı çalma listelerinde radyo kayıt özelliğinin tetiklenmemesine neden olan sorun düzeltildi.
+      Artık akış kaydı programın tüm bölümlerinde sorunsuz şekilde çalışmaktadır.
+    </li>
+
+    <li>
+      <strong>Kısayol tuşlarında sembol desteği:</strong>
+      Kısayol atamalarında <strong>=</strong>, <strong>-</strong>, <strong>.</strong> ve diğer sembollerin
+      kullanılamamasına neden olan hata giderildi.
+      Artık program, komut atamalarında tüm sembolleri doğru şekilde algılar.
+    </li>
+
+    <li>
+      <strong>Sistem tepsisinden global kontrol:</strong>
+      “Program penceresini göster/gizle” işlevi için atanan kısayolun,
+      sembol içeren tuş kombinasyonlarında (örneğin <code>Alt + =</code>)
+      sistem tepsisindeyken tetiklenmemesine neden olan hata düzeltildi.
+      Artık pencere, kullanılan tuş kombinasyonundan bağımsız olarak güvenilir biçimde açılıp kapatılmaktadır.
+    </li>
+  </ol>
+
+<h2>Sürüm 3.0 – Yenilikler</h2>
+
+<ol>
+  <li><strong>Uzun zamandır beklenen kayıt özelliği:</strong>
+    <ul>
+      <li><strong>Ctrl + R</strong> → Radyo istasyonunu kaydetmeyi başlat</li>
+      <li><strong>Ctrl + Shift + R</strong> → Kaydı duraklat / devam ettir</li>
+      <li>NVDA, kayıt sırasında yapılan işlemleri sesli olarak bildirir</li>
+      <li>Tüm kayıtlar varsayılan olarak <strong>Recordings</strong> klasörüne kaydedilir</li>
+      <li>Kayıt ayarlarından kayıt klasörü değiştirilebilir</li>
+      <li><strong>Her radyo istasyonunun kayıtlarını ayrı klasörlerde sakla</strong> (onay kutusu)</li>
+      <li>Onay kutusu etkinse, kayıtlar istasyon adıyla kaydedilir</li>
+      <li>Kullanıcı kayıt formatını ve kaliteyi seçebilir</li>
+    </ul>
+  </li>
+
+  <li><strong>Sistem tepsisine küçültme:</strong>
+    <ul>
+      <li><strong>Ctrl + Shift + T</strong> → Uygulama sistem tepsisine küçültülür / geri açılır</li>
+    </ul>
+  </li>
+
+  <li><strong>Global kısayollar:</strong>
+    <ul>
+      <li><strong>Alt + Shift + Yukarı / Aşağı</strong> → Ses artırma / azaltma</li>
+      <li><strong>Alt + Shift + Sol / Sağ</strong> → Radyo istasyonları arasında geçiş</li>
+      <li><strong>Ctrl + Shift + Boşluk</strong> → Çalma / duraklatma</li>
+      <li>Multimedya tuşları global olarak çalışır</li>
+    </ul>
+  </li>
+
+  <li><strong>Favori Radyo İstasyonlarını Taşıma:</strong>
+    <ul>
+      <li>Favori istasyonlar arasında yer değiştirme mümkündür</li>
+      <li>Taşımak istediğiniz istasyona gelin ve <strong>Alt + X</strong> basın</li>
+      <li>NVDA işlemi seslendirir</li>
+      <li>Hedef konuma gidin ve <strong>Alt + V</strong> ile taşıyın</li>
+      <li>İşlemi iptal etmek için <strong>Alt + Z</strong> kullanabilirsiniz</li>
+    </ul>
+  </li>
+
+
+<li><strong>Radyo İstasyonlarını Düzenleme:</strong>
+  <ul>
+    <li><strong>Ctrl + E</strong> → Yalnızca “Favoriler” ve “Radyo istasyonlarım” bölümlerinde çalışır</li>
+    <li>Radyo istasyonunun URL / dinleme linki değiştirilebilir</li>
+    <li>
+      Örnek: Eğer bir radyo çalışmıyorsa veya sunucuda yoksa,
+      kendi bulduğunuz URL/dinleme linkini ekleyerek radyoyu düzenleyebilirsiniz.
+    </li>
+  </ul>
+</li>
+
+  <li><strong>Son dinlenen istasyonu otomatik oynatma:</strong>
+    Program başlatıldığında son dinlenen istasyon otomatik olarak oynatılabilir.
+  </li>
+
+  <li><strong>Zamanlayıcı:</strong>
+    <ul>
+      <li><strong>Alt + T</strong> → Zamanlayıcı penceresini açar</li>
+      <li>Süre dolduğunda program veya bilgisayar kapatılabilir</li>
+    </ul>
+  </li>
+
+  <li><strong>Yerelleştirme güncellemeleri:</strong>
+    Azerbaycanca, Rusça ve Türkçe çeviriler güncellendi.
+  </li>
+
+<li><strong>Erişilebilirlik iyileştirmeleri (NVDA):</strong>
+  Ses seviyesi denetimine odaklanıldığında NVDA,
+  bunun bir ses seviyesi kaydırıcısı olduğunu bildirir
+  (örneğin: “Ses seviyesi, %50”).
+</li>
+
+  <li><strong>Tekrarlanan istasyonlar:</strong>
+    Tekrarlanan istasyonları gizleme özelliği artık kararlı şekilde çalışır.
+  </li>
+
+  <li><strong>Koyu tema:</strong>
+    Koyu tema ayarlar penceresinde doğru şekilde çalışır.
+  </li>
+
+
+<li><strong>Birden fazla sunucu kullanımı:</strong>
+  <ul>
+    <li>Uygulama, radyo veritabanına erişim için birden fazla sunucu kullanır.</li>
+    <li>Eğer kullanılan sunucuya bağlantı kurulamazsa, uygulama otomatik olarak diğer sunucuya geçer.</li>
+    <li>Bu işlem kullanıcı müdahalesi olmadan arka planda gerçekleşir.</li>
+  </ul>
+</li>
+
+  <li><strong>Sistem tepsisinde çalan parça bilgisi:</strong>
+    Radyo meta veri gönderiyorsa, sistem tepsisindeki uygulama simgesinde
+    çalan parça bilgisi gösterilir.
+  </li>
+
+  <li><strong>Ses çıkış aygıtı:</strong>
+    Ayarlardan ses çıkış aygıtı seçilebilir.
+  </li>
+
+
+<li><strong>Ayarlar penceresinde artık:</strong>
+  <ul>
+    <li><strong>Enter</strong> → Ayarları kaydeder ve pencereyi kapatır</li>
+    <li><strong>Esc</strong> → Değişiklikleri iptal eder ve pencereyi kapatır</li>
+  </ul>
+</li>
+
+  <li><strong>Popüler istasyonlar:</strong>
+    En çok dinlenen istasyonların listelendiği yeni bölüm eklendi.
+  </li>
+
+  <li><strong>Hata düzeltmeleri ve altyapı güncellemeleri:</strong>
+    <ul>
+      <li>Uygulama daha kararlı hâle getirildi</li>
+      <li>Kütüphaneler güncellendi</li>
+      <li>Python en son sürüme yükseltildi</li>
+    </ul>
+  </li>
+</ol>
+
+<h2>Sürüm 2.0 – Yenilikler</h2>
+<ol>
+  <li><strong>Koyu tema eklendi</strong>: koyu tema, ana pencerelerde çalışır (bağlam menüsü standart görünebilir).</li>
+  <li><strong>Azerbaycanca dil desteği</strong>: Azerbaycanca yerelleştirme eklendi.</li>
+  <li><strong>Dil seçimi</strong>: arayüz dili seçimi eklendi.</li>
+  <li><strong>Ayarlar</strong>: ayarlar penceresi eklendi (arama limiti ve tekrarlanan istasyonları gizleme dâhil).</li>
+  <li><strong>Türler</strong>: türe göre filtreleme eklendi.</li>
+  <li><strong>.m3u oynatma listeleri</strong>: <code>playlist</code> klasöründen .m3u desteklenir (“Radyo istasyonlarım”).</li>
+  <li><strong>İstasyon bilgisi</strong>: bilgi penceresi <code>Esc</code> ile kapanır.</li>
+  <li><strong>Düğmelerin büyütülmesi</strong>: az gören kullanıcılar için bazı düğmelerin boyutu iyileştirildi.</li>
+</ol>
+
+<h2>Hata düzeltmeleri</h2>
+<ol>
+  <li>Uygulamanın kararlılığı ve genel çalışması iyileştirildi.</li>
+</ol>
+
+</body>
+</html>

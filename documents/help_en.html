@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radio Player Help</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; background-color: #f4f4f4; color:#222; }
+    h1, h2, h3 { color: #333; }
+    ul, ol { margin: 10px 0; padding-left: 22px; }
+    li { margin: 6px 0; }
+    code { background-color: #e8e8e8; padding: 2px 4px; border-radius: 4px; }
+    .note { background: #fff; border-left: 4px solid #888; padding: 10px 12px; margin: 12px 0; }
+  </style>
+</head>
+<body>
+
+<h1>Radio Player Help</h1>
+
+<h2>About the Application</h2>
+<p>
+  Radio Player is an accessible internet radio application designed for blind users.
+  The application supports Russian, Turkish, and Azerbaijani languages.
+  The application was developed by Neiman Aghayev with the help of artificial intelligence.
+</p>
+
+<h2>Accessibility</h2>
+<p>The program is fully accessible for blind users via NVDA. JAWS support has not been tested.</p>
+
+<h2>Main Window</h2>
+<p>The main window is a tree view where you can see:</p>
+<ul>
+  <li><strong>Favorite Stations</strong></li>
+  <li><strong>Popular Stations</strong></li>
+  <li><strong>Countries</strong></li>
+  <li><strong>Genres</strong></li>
+  <li><strong>My Radio Stations</strong></li>
+</ul>
+<p>Select the desired category and press <strong>Enter</strong> to see the stations. If you are in the "Favorites" section, radio stations load automatically.</p>
+
+<h3>Genres</h3>
+<p>In the tree, you can see radio station genres, which allow you to filter stations.</p>
+
+<h3>My Radio Stations</h3>
+<p>
+  If you place <code>.m3u</code> files in the <code>playlist</code> folder, the "My Radio Stations" section will appear in the tree.
+</p>
+<div class="note">
+  <strong>Important:</strong> It is not recommended to create a separate <code>.m3u</code> file for each radio station; it is better to collect the desired stations in one file.
+  If there are no <code>.m3u</code> files in the folder, the "My Radio Stations" item disappears.
+</div>
+<p><strong>Note:</strong> If you have a TV playlist in <code>.m3u</code> format, it can be played, but only audio will be available.</p>
+
+<h2>Searching for Radio Stations</h2>
+<p>Users can search for radio stations by the following criteria:</p>
+<ul>
+  <li>By all categories</li>
+  <li>By genres</li>
+  <li>By countries</li>
+</ul>
+<p>
+  By default, 50 results are displayed in the search. If more than 50 stations are found, a "Load more" button will be available.
+  Users can set a limit on the number of radio stations displayed in search results (50, 100, 150, 200, 250, or 500).
+</p>
+
+<h2>Playback Control</h2>
+<p>The application has the following buttons for playback control:</p>
+<ul>
+  <li>Next station</li>
+  <li>Previous station</li>
+  <li>Play/Pause</li>
+  <li>Volume slider</li>
+</ul>
+
+<h2>System Tray</h2>
+<ul>
+  <li><strong>Ctrl + Shift + T</strong> → Minimize / restore the application to the system tray</li>
+  <li>Hovering over the <strong>Radio Player</strong> icon in the system tray displays the current track if the radio station transmits metadata</li>
+</ul>
+
+<h2>Context Menu</h2>
+<p>The context menu for each radio station includes the following options:</p>
+<ul>
+  <li>Copy current track name</li>
+  <li>Copy track name</li>
+  <li>Add to favorites</li>
+  <li>Remove from favorites</li>
+  <li>Show radio station information</li>
+  <li>Copy stream URL</li>
+</ul>
+
+<h2>Hotkeys</h2>
+<ul>
+  <li><code>F3</code>: Search for radio stations.</li>
+  <li><code>F4</code>: Open settings.</li>
+
+  <li><code>Ctrl + Left/Right</code>: Switch to the previous or next radio station.</li>
+  <li><code>Ctrl + Up/Down</code>: Increase or decrease the volume.</li>
+  <li><code>Ctrl + Space</code>: Play/pause the current radio station.</li>
+
+  <li><code>Ctrl + T</code>: Copy the name of the current track.</li>
+  <li><code>Ctrl + U</code>: Copy the stream URL of the radio station.</li>
+  <li><code>Ctrl + F</code>: Add or remove a radio station from favorites.</li>
+  <li><code>Ctrl + I</code>: Show information about the radio station.</li>
+
+  <li><code>Ctrl + E</code>: Edit a radio station (for "Favorites" and "My Stations").</li>
+
+  <li><code>Ctrl + R</code>: Start recording a radio station.</li>
+  <li><code>Ctrl + Shift + R</code>: Pause / resume recording.</li>
+
+  <li><code>Alt + X</code>: Start moving the selected station in "Favorites".</li>
+  <li><code>Alt + V</code>: Paste the station into a new position in "Favorites".</li>
+  <li><code>Alt + Z</code>: Cancel moving the station in "Favorites".</li>
+
+  <li><code>Alt + T</code>: Open the timer window.</li>
+</ul>
+
+<h3>Global Hotkeys: </h3>
+<ul>
+  <li><code>Alt + Shift + Up/Down</code>: Change the volume.</li>
+  <li><code>Alt + Shift + Left/Right</code>: Switch between radio stations.</li>
+  <li><code>Ctrl + Shift + Space</code>: Play / pause.</li>
+  <li>Multimedia keys on the keyboard also work globally.</li>
+</ul>
+
+<h2>Timer</h2>
+<ul>
+  <li>The timer window opens with the <strong>Alt + T</strong> hotkey.</li>
+  <li>In the timer, you can select an action upon time expiration:
+    <ul>
+      <li>Close the program</li>
+      <li>Turn off the computer</li>
+    </ul>
+  </li>
+</ul>
+
+<h2>Settings</h2>
+<p>The following parameters can be configured in the settings:</p>
+<ul>
+  <li><strong>Search Limit</strong>: Set the limit for the number of radio stations displayed in search results (50, 100, 150, 200, 250, or 500). It is important to note that in the search results, as well as in the countries or genres tree, all stations are loaded regardless of the set limit.</li>
+  <li><strong>Hide Duplicate Stations</strong>: This feature allows you to efficiently hide/remove duplicate radio stations. If you notice that some important stations are hidden, you can always disable this setting. Duplicate removal is applied to the countries tree, genres tree, and search results; favorites or your own playlists remain untouched.</li>
+  <li><strong>Interface Language Selection</strong>: Ability to change the interface language to Azerbaijani, Russian, or Turkish.</li>
+  <li><strong>Dark Theme</strong>: Enable dark theme.</li>
+  <li><strong>Automatically play the last station on startup</strong>: When this option is enabled, the program automatically starts the last listened radio station.</li>
+  <li><strong>Output Device</strong>: You can select the audio output device.</li>
+
+  <li><strong>Recording Settings</strong>:
+    <ul>
+      <li>You can change the folder for saving recordings</li>
+      <li><strong>Save recordings of each radio station in a separate folder</strong></li>
+      <li>If the checkbox is set, recordings are saved with the radio station's name</li>
+      <li>The user can choose the recording format and quality</li>
+    </ul>
+  </li>
+
+  <li><strong>Hotkey Settings</strong>:
+    <ul>
+      <li>You can change, delete, or reset all hotkeys to default</li>
+      <li>All global and local hotkeys are grouped for convenience</li>
+    </ul>
+  </li>
+
+  <li><strong>In settings now:</strong>
+    <ul>
+      <li>Pressing <strong>Enter</strong> closes the settings window and saves changes</li>
+      <li>Pressing <strong>Esc</strong> cancels changes and closes the window</li>
+    </ul>
+  </li>
+</ul>
+
+<h2>What's New in Version 4.0</h2>
+<ol>
+
+  <li><strong>BASS AAC Support</strong>:
+    <ul>
+      <li>Added the <strong>bass_aac.dll</strong> library for proper stream handling</li>
+    </ul>
+  </li>
+
+  <li><strong>Playback Stability and Buffering</strong>:
+    <ul>
+      <li>Improved playback stability of radio stations</li>
+      <li>Added network buffer setting</li>
+      <li>Default value set to <strong>3 seconds</strong></li>
+      <li>Can be changed manually in settings (e.g., to 5)</li>
+      <li>The larger the buffer value, the longer the startup, but fewer interruptions</li>
+      <li>Added timeouts and automatic reconnection</li>
+    </ul>
+  </li>
+
+  <li><strong>Recording Scheduler</strong>:
+    <ul>
+      <li><strong>Alt + Shift + R</strong> → open the task list</li>
+      <li>Before opening the scheduler, you need to be in any station list:
+        <ul>
+          <li>favorites</li>
+          <li>playlist</li>
+          <li>genre</li>
+          <li>country</li>
+        </ul>
+      </li>
+      <li>Press <strong>Add Task</strong> — a station list will open</li>
+      <li>In the editor, specify:
+        <ul>
+          <li>date (day.month.year)</li>
+          <li>time</li>
+          <li>duration</li>
+        </ul>
+      </li>
+      <li>Default duration is <strong>0:30</strong></li>
+      <li>Select the mode (once or repeat) and press <strong>Save</strong></li>
+      <li>The task will appear in the list</li>
+    </ul>
+  </li>
+
+  <li><strong>Open URL</strong>:
+    <ul>
+      <li><strong>Alt + U</strong> → open a link</li>
+      <li>Can play, add to favorites, or add to a playlist</li>
+    </ul>
+  </li>
+
+  <li><strong>Playlists</strong>:
+    <ul>
+      <li>Added playlist creation</li>
+      <li>Adding stations from URL</li>
+      <li>Deleting a station via the menu or the <strong>Delete</strong> key</li>
+    </ul>
+  </li>
+
+  <li><strong>Listening History</strong>:
+    <ul>
+      <li>Added listening history of stations</li>
+      <li>Available in the <strong>"Recently Played"</strong> section</li>
+      <li>Replaying a station does not create a duplicate but moves it to the top</li>
+      <li>Can be enabled/disabled and the limit can be set</li>
+    </ul>
+  </li>
+
+  <li><strong>Event Announcements</strong>:
+    <ul>
+      <li>Added the <strong>accessible_output2</strong> library</li>
+    </ul>
+  </li>
+
+  <li><strong>Unlimited Search</strong>:
+    <ul>
+      <li>Added the "Unlimited" option</li>
+      <li>All stations are loaded without restriction</li>
+      <li>The "Load more" button is no longer required</li>
+    </ul>
+  </li>
+
+  <li><strong>Languages and Localization</strong>:
+    <ul>
+      <li>Added English language support</li>
+      <li>System language is detected automatically</li>
+      <li>If the language is not supported, English is used</li>
+    </ul>
+  </li>
+
+<li><strong>Local Radio Browser Database</strong>:
+  <ul>
+    <li>Added the ability to use a local radio station database.</li>
+    <li>The database is saved to the <strong>radio_database.json</strong> file.</li>
+    <li>If the local database is enabled, the program takes countries, genres, search, and station lists from the local file.</li>
+    <li>This function is primarily intended for cases where the connection to the Radio Browser servers is unstable or unavailable, for example in Russia.</li>
+    <li>If the database file is missing, the program will offer to download it and show a detailed process log.</li>
+    <li>The log displays the number of loaded stations, found countries, and genres.</li>
+    <li>When updating, the old database is not deleted until the new one is successfully loaded.</li>
+    <li>If the setting to hide duplicate stations is enabled, duplicates are hidden during display: separately for countries, genres, search, and popular stations.</li>
+    <li>When downloading, the database is saved completely without deleting stations to avoid data loss.</li>
+    <li>If duplicate hiding is disabled, the full database is displayed without filtering.</li>
+    <li>It is recommended to use the local database only when the connection to the servers is unstable.</li>
+    <li>When using the local database, there may be a loss of up-to-date updates until the next database update.</li>
+    <li>To view the newest and most current stations, it is better to use the normal mode via the API.</li>
+  </ul>
+</li>
+
+  <li><strong>Fixes</strong>:
+    <ul>
+      <li>Fixed bugs</li>
+      <li>Improved stability</li>
+    </ul>
+  </li>
+
+</ol>
+
+<h2>What's New in Radio Player 3.2</h2>
+
+<ul>
+  <li>
+    <strong>Fixed recording of some radio stations.</strong><br>
+    Previously, individual stations might not record. In version 3.2, recording works correctly.
+  </li>
+  <li>
+    <strong>Fixed loading of stations by country.</strong><br>
+    Previously, when selecting a country with the Enter key, for example, 5000 stations were displayed, but only 1000 loaded.
+    Now the full list of stations loads.
+  </li>
+</ul>
+
+<h2>What's New in Version 3.1</h2>
+
+  <ol>
+    <li>
+      <strong>Saving in "My Stations":</strong>
+      Fixed an error where changes after editing a station (name or URL) were not saved and reverted to old data after restart.
+      Now all edits are instantly written to the playlist file and saved forever.
+    </li>
+
+    <li>
+      <strong>Recording in "My Stations":</strong>
+      Fixed an issue where the radio recording function did not work in the user playlists section.
+      Now stream recording works stably in all program categories.
+    </li>
+
+    <li>
+      <strong>Support for symbols in hotkeys:</strong>
+      Fixed the inability to use characters like <strong>=</strong>, <strong>-</strong>, <strong>.</strong> and other symbols in key combinations.
+      Now the program correctly recognizes any characters when assigning commands.
+    </li>
+
+    <li>
+      <strong>Global control from the tray:</strong>
+  Fixed an error where the "Show/Hide program window" hotkey did not work
+  if it was assigned to combinations with symbols (e.g., <code>Alt + =</code>),
+  when the application was in the system tray.
+  Now the key combination works correctly with any combination.
+</li>
+  </ol>
+
+<h2>What's New in Version 3.0</h2>
+<ol>
+  <li><strong>Long-awaited recording function</strong>:
+    <ul>
+      <li><strong>Ctrl + R</strong> → Start recording a radio station</li>
+      <li><strong>Ctrl + Shift + R</strong> → Pause / resume recording</li>
+      <li>NVDA announces actions during recording</li>
+      <li>All recordings are saved to the <strong>Recordings</strong> folder by default</li>
+      <li>Through recording settings, you can change the save folder</li>
+      <li><strong>Save recordings of each radio station in a separate folder</strong> (checkbox)</li>
+      <li>If the checkbox is set, recordings are saved with the radio station's name</li>
+      <li>The user can choose the recording format and quality</li>
+    </ul>
+  </li>
+
+  <li><strong>Minimizing to system tray</strong>: added tray management and global hotkeys.</li>
+
+  <li><strong>Moving favorite radio stations</strong>: you can change the order of stations in "Favorites" (Alt+X / Alt+V / Alt+Z).</li>
+
+  <li><strong>Editing radio stations</strong>: you can edit stations in "Favorites" and "My Stations" (Ctrl+E).</li>
+
+  <li><strong>Automatic playback of the last station</strong>: added an option in settings to auto-start the last radio station.</li>
+
+  <li><strong>Timer</strong>: added a timer window (Alt+T) with the ability to close the program or turn off the computer upon time expiration.</li>
+
+  <li><strong>Localization updates</strong>: updated Azerbaijani, Russian, and Turkish localizations.</li>
+
+  <li><strong>Accessibility improvement (NVDA)</strong>: when focusing on the volume slider, NVDA announces volume level changes.</li>
+
+  <li><strong>Duplicate removal</strong>: the function to hide duplicate stations works correctly and stably.</li>
+
+  <li><strong>Dark theme</strong>: dark theme works correctly in the settings window.</li>
+
+  <li><strong>Radio station server failover</strong>: if one server is unavailable, the program switches to a working server (if an alternative exists).</li>
+
+  <li><strong>Display current track in the tray</strong>: the application icon in the system tray displays the current track if the radio station transmits metadata.</li>
+
+  <li><strong>Output device</strong>: you can select the audio output device in settings.</li>
+
+  <li><strong>In settings now</strong>:
+    <ul>
+      <li>Pressing <strong>Enter</strong> closes the settings window and saves changes</li>
+      <li>Pressing <strong>Esc</strong> cancels changes and closes the window</li>
+    </ul>
+  </li>
+
+  <li><strong>Popular stations</strong>: added a new "Popular Stations" section that displays the most listened radio stations.</li>
+
+  <li><strong>Bug fixes</strong>: fixed minor bugs for stable and reliable operation of the application.</li>
+
+  <li><strong>Python and library updates</strong>:
+    <ul>
+      <li>All used libraries have been updated to the latest versions</li>
+      <li><strong>Python updated to the latest version</strong></li>
+    </ul>
+  </li>
+</ol>
+
+<h2>What's New in Version 2.0</h2>
+<ol>
+  <li><strong>Added dark theme</strong>: the dark theme is intended for visually impaired users and partially works in the program window, search window, station information window, and settings window. Unfortunately, it was not possible to implement a dark theme for context menu elements.</li>
+  <li><strong>Azerbaijani language support</strong>: added Azerbaijani localization.</li>
+  <li><strong>Language selection</strong>: added the ability to select the interface language. Currently, Azerbaijani, Russian, and Turkish languages are supported.</li>
+  <li><strong>Settings</strong>: settings have been added to this version (F4 or via the menu), including search limit and hiding duplicate stations.</li>
+  <li><strong>Genres</strong>: added the ability to filter radio stations by genre.</li>
+  <li><strong>Playlist support</strong>: support for <code>.m3u</code> playlists in the <code>playlist</code> folder ("My Radio Stations").</li>
+  <li><strong>Station information</strong>: station information can now be closed not only with Alt+F4 but also with the Escape key.</li>
+  <li><strong>Increased button size</strong>: increased the size of some buttons for the convenience of visually impaired users.</li>
+</ol>
+
+<h2>Bug Fixes</h2>
+<ol>
+  <li><strong>Minor fixes</strong>: carried out additional minor fixes to improve the stability and functionality of the application.</li>
+</ol>
+
+</body>
+</html>
