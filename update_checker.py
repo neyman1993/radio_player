@@ -155,10 +155,21 @@ def fetch_latest_release(include_prerelease=False):
 
 
 def find_zip_asset(release):
-    for asset in release.get("assets", []):
-        if asset.get("name", "").lower().endswith(".zip"):
-            return asset
-    return None
+    zips = [a for a in release.get("assets", []) if a.get("name", "").lower().endswith(".zip")]
+    if not zips:
+        return None
+    is_64bit = sys.maxsize > 2**32
+    if not is_64bit:
+        for asset in zips:
+            name = asset.get("name", "").lower()
+            if "x86" in name or "32bit" in name or "win32" in name:
+                return asset
+    else:
+        for asset in zips:
+            name = asset.get("name", "").lower()
+            if "x86" not in name and "32bit" not in name and "win32" not in name:
+                return asset
+    return zips[0]
 
 
 def download_asset(asset, on_progress=None):

@@ -1,10 +1,12 @@
 # -*- mode: python ; coding: utf-8 -*-
+import sys
 
+_dll_prefix = 'x86/' if sys.maxsize <= 2**32 else ''
 
 a = Analysis(
     ['radio_player.py'],
     pathex=[],
-    binaries=[('bass.dll', '.'), ('basshls.dll', '.'), ('bass_aac.dll', '.')],
+    binaries=[(_dll_prefix + 'bass.dll', '.'), (_dll_prefix + 'basshls.dll', '.'), (_dll_prefix + 'bass_aac.dll', '.')],
     datas=[],
     hiddenimports=[],
     hookspath=[],

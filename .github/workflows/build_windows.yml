@@ -9,34 +9,73 @@ permissions:
   contents: write
 
 jobs:
-  build:
+  build_x64:
     runs-on: windows-latest
     steps:
     - uses: actions/checkout@v4
     - uses: actions/setup-python@v5
       with:
         python-version: '3.12'
-    - name: Install dependencies
+        architecture: 'x64'
+    - name: Install dependencies (x64)
       run: |
         python -m pip install --upgrade pip
         pip install wxPython requests accessible_output2 pywin32 pyinstaller
-    - name: Build radio_player and updater
+    - name: Build radio_player and updater (x64)
       shell: pwsh
       run: |
         pyinstaller --noconfirm radio_player.spec
         pyinstaller --noconfirm --onefile --noconsole updater.py --distpath dist/radio_player
         Copy-Item -Path "documents", "locales", "ffmpeg" -Destination "dist/radio_player" -Recurse -Force
         Compress-Archive -Path "dist/radio_player/*" -DestinationPath "radio_player.zip" -Force
-    - name: Upload Artifact
+    - name: Upload x64 Artifact
       uses: actions/upload-artifact@v4
       with:
-        name: radio_player_windows
+        name: radio_player_x64
         path: radio_player.zip
+
+  build_x86:
+    runs-on: windows-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+        architecture: 'x86'
+    - name: Install dependencies (x86)
+      run: |
+        python -m pip install --upgrade pip
+        pip install wxPython requests accessible_output2 pywin32 pyinstaller
+    - name: Build radio_player and updater (x86)
+      shell: pwsh
+      run: |
+        pyinstaller --noconfirm radio_player.spec
+        pyinstaller --noconfirm --onefile --noconsole updater.py --distpath dist/radio_player
+        Copy-Item -Path "documents", "locales", "ffmpeg" -Destination "dist/radio_player" -Recurse -Force
+        Compress-Archive -Path "dist/radio_player/*" -DestinationPath "radio_player_x86.zip" -Force
+    - name: Upload x86 Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: radio_player_x86
+        path: radio_player_x86.zip
+
+  publish:
+    needs: [build_x64, build_x86]
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/download-artifact@v4
+      with:
+        name: radio_player_x64
+        path: release_files
+    - uses: actions/download-artifact@v4
+      with:
+        name: radio_player_x86
+        path: release_files
     - name: Publish Windows Release
       uses: softprops/action-gh-release@v2
       with:
         tag_name: v5.1
-        name: "Radio Player Windows x64-bit v5.1"
+        name: "Radio Player Windows (x64 / x86) v5.1"
         make_latest: true
         body: |
           {
@@ -53,6 +92,8 @@ jobs:
               "body": "<h2>What's new in v5.1</h2><ul><li>Fixed an issue where «My Stations» appeared twice;</li><li>Added optional debug logging in Settings (off by default);</li><li>Added «By genre» and «By country» sorting under Tools → Sort plus customizable hotkeys for all sort modes (<code>Ctrl+1</code>…<code>Ctrl+7</code>);</li><li>Update dialog now shows combined release notes for any skipped versions;</li><li>Updated update checker for the unified Windows & Android repository;</li><li>Included <code>updater.exe</code> in the release archive.</li></ul><h2>What's new in v5.0</h2><p><strong>Important notice:</strong> settings, favorites, and history have migrated to JSON (.pkl files are imported automatically on first launch and removed). Backing up favorites beforehand is recommended.</p><ol><li>10-band equalizer (Ctrl + Shift + E) with presets and custom mode;</li><li>New «Playback» tab in Settings (audio device, buffer, autoplay, equalizer, auto-reconnect, auto-switch, fade in/out, volume normalization);</li><li>New «Accessibility» tab in Settings (category-based spoken announcements);</li><li>Track history section in the tree (off by default) with configurable limit;</li><li>Split recording by metadata tracks and «Original stream» format (default);</li><li>New tools & shortcuts: Random station (F5), Filter list (Ctrl + Shift + F / Esc), Sorting (Default, A-Z, Z-A, Popularity, Bitrate), Tree order customization, Playlist reordering (Alt+X/V/Z);</li><li>Improved AAC/AAC+ support & live stream technical info;</li><li>13 new genres + optional country/genre name translation (off by default);</li><li>Fixed genre station counts (hidebroken=true), improved HTTP redirects, clipboard fix on exit, and lib/documents/locales folder layout.</li></ol>"
             }
           }
-        files: radio_player.zip
+        files: |
+          release_files/radio_player.zip
+          release_files/radio_player_x86.zip
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
