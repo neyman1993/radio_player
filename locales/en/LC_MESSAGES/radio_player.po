@@ -1530,3 +1530,15 @@ msgstr "Station can only be moved within the same list"
 
 msgid "Günlük kaydını (log) etkinleştir"
 msgstr "Enable logging"
+
+msgid "Türe göre"
+msgstr "By genre"
+
+msgid "Ülkeye göre"
+msgstr "By country"
+
+msgid "Türe göre sıralandı"
+msgstr "Sorted by genre"
+
+msgid "Ülkeye göre sıralandı"
+msgstr "Sorted by country"

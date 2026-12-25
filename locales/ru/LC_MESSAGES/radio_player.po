@@ -1530,3 +1530,15 @@ msgstr "Станцию можно перемещать только внутри
 
 msgid "Günlük kaydını (log) etkinleştir"
 msgstr "Включить запись журнала работы (лог)"
+
+msgid "Türe göre"
+msgstr "По жанру"
+
+msgid "Ülkeye göre"
+msgstr "По стране"
+
+msgid "Türe göre sıralandı"
+msgstr "Отсортировано по жанру"
+
+msgid "Ülkeye göre sıralandı"
+msgstr "Отсортировано по стране"

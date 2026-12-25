@@ -601,20 +601,65 @@ class RadioPlayer(wx.Frame):
             station = self.stations[selected]
             self.play_station(station)
 
-    def display_stations_in_list(self, stations, is_filtered=False):
-        if not is_filtered:
+    def _get_station_primary_genre(self, station):
+        tags_raw = str(station.get('tags') or '')
+        parts = [t.strip() for t in tags_raw.split(',') if t.strip()]
+        if not parts:
+            return ''
+        chosen = parts[0]
+        if self.settings.get('translate_catalog_names', False):
+            try:
+                from catalog_i18n import translate_genre
+                lang = self.settings.get('language', 'system')
+                return translate_genre(chosen, lang)
+            except Exception:
+                pass
+        return chosen[:1].upper() + chosen[1:] if chosen else ''
+
+    def _get_station_country(self, station):
+        raw = str(station.get('country') or '').strip()
+        if not raw:
+            return ''
+        if self.settings.get('translate_catalog_names', False):
+            try:
+                from catalog_i18n import translate_country
+                lang = self.settings.get('language', 'system')
+                return translate_country(raw, lang)
+            except Exception:
+                pass
+        return raw
+
+    def _format_station_display_name(self, station):
+        name = station.get('name', '')
+        mode = getattr(self, '_current_sort_mode', 'default')
+        if mode == 'genre':
+            g = self._get_station_primary_genre(station)
+            return f"{name} ({g})" if g else name
+        if mode == 'country':
+            c = self._get_station_country(station)
+            return f"{name} ({c})" if c else name
+        if mode == 'bitrate':
+            try:
+                br = int(station.get('bitrate', 0) or 0)
+                return f"{name} ({br} kbps)" if br > 0 else name
+            except Exception:
+                return name
+        return name
+
+    def display_stations_in_list(self, stations, is_filtered=False, preserve_sort=False):
+        if not is_filtered and not preserve_sort:
             self._unfiltered_stations = list(stations)
             self._is_filtered = False
             self._current_sort_mode = 'default'
             if hasattr(self, 'menu_manager') and hasattr(self.menu_manager, 'update_sort_menu_state'):
                 self.menu_manager.update_sort_menu_state()
-        else:
+        elif is_filtered:
             self._is_filtered = True
         self.station_list.DeleteAllItems()
         self.stations = list(stations)
         for station in self.stations:
             if 'url_resolved' in station:
-                self.station_list.InsertItem(self.station_list.GetItemCount(), station['name'])
+                self.station_list.InsertItem(self.station_list.GetItemCount(), self._format_station_display_name(station))
 
     def open_filter_dialog(self):
         if not self._unfiltered_stations and not self.stations:
@@ -678,11 +723,23 @@ class RadioPlayer(wx.Frame):
                     return 0
             sorted_list = sorted(source, key=_bitrate, reverse=True)
             msg = _("Bit hızına göre sıralandı")
+        elif mode == 'genre':
+            def _genre_key(s):
+                g = self._get_station_primary_genre(s)
+                return (0 if g else 1, g.lower(), (s.get('name') or '').lower())
+            sorted_list = sorted(source, key=_genre_key)
+            msg = _("Türe göre sıralandı")
+        elif mode == 'country':
+            def _country_key(s):
+                c = self._get_station_country(s)
+                return (0 if c else 1, c.lower(), (s.get('name') or '').lower())
+            sorted_list = sorted(source, key=_country_key)
+            msg = _("Ülkeye göre sıralandı")
         else:
             sorted_list = list(self._unfiltered_stations) if self._unfiltered_stations else source
             msg = _("Varsayılan sıralama")
 
-        self.display_stations_in_list(sorted_list, is_filtered=self._is_filtered)
+        self.display_stations_in_list(sorted_list, is_filtered=self._is_filtered, preserve_sort=True)
         self._current_sort_mode = mode
         if hasattr(self, 'menu_manager') and hasattr(self.menu_manager, 'update_sort_menu_state'):
             self.menu_manager.update_sort_menu_state()

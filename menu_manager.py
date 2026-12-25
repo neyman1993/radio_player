@@ -275,12 +275,16 @@ class MenuManager:
         sort_za_item = sort_menu.AppendRadioItem(-1, _("Ada göre (Z-A)"))
         sort_pop_item = sort_menu.AppendRadioItem(-1, _("Popülerliğe göre"))
         sort_bitrate_item = sort_menu.AppendRadioItem(-1, _("Bit hızına göre"))
+        sort_genre_item = sort_menu.AppendRadioItem(-1, _("Türe göre"))
+        sort_country_item = sort_menu.AppendRadioItem(-1, _("Ülkeye göre"))
         self.sort_menu_items = {
             'default': sort_default_item,
             'name_asc': sort_az_item,
             'name_desc': sort_za_item,
             'popular': sort_pop_item,
             'bitrate': sort_bitrate_item,
+            'genre': sort_genre_item,
+            'country': sort_country_item,
         }
         tools_menu.AppendSubMenu(sort_menu, _("Sıralama"))
 
@@ -309,6 +313,8 @@ class MenuManager:
         self.parent.Bind(wx.EVT_MENU, lambda e: self.parent.sort_stations('name_desc'), sort_za_item)
         self.parent.Bind(wx.EVT_MENU, lambda e: self.parent.sort_stations('popular'), sort_pop_item)
         self.parent.Bind(wx.EVT_MENU, lambda e: self.parent.sort_stations('bitrate'), sort_bitrate_item)
+        self.parent.Bind(wx.EVT_MENU, lambda e: self.parent.sort_stations('genre'), sort_genre_item)
+        self.parent.Bind(wx.EVT_MENU, lambda e: self.parent.sort_stations('country'), sort_country_item)
         self.parent.Bind(wx.EVT_MENU, self.on_help, help_item)
         self.parent.Bind(wx.EVT_MENU, self.on_about, about_item)
         self.parent.Bind(wx.EVT_MENU, self.on_check_updates, check_updates_item)

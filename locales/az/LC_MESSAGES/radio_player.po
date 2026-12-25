@@ -1526,3 +1526,15 @@ msgstr "Stansiya yalnız seçildiyi siyahı daxilində köçürülə bilər"
 
 msgid "Günlük kaydını (log) etkinleştir"
 msgstr "İş jurnalının (log) yazılmasını aktivləşdir"
+
+msgid "Türe göre"
+msgstr "Janra görə"
+
+msgid "Ülkeye göre"
+msgstr "Ölkəyə görə"
+
+msgid "Türe göre sıralandı"
+msgstr "Janra görə sıralandı"
+
+msgid "Ülkeye göre sıralandı"
+msgstr "Ölkəyə görə sıralandı"

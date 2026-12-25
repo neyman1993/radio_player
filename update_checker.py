@@ -109,6 +109,30 @@ def github_headers():
     return headers
 
 
+def fetch_newer_releases(current_version, include_prerelease=False):
+    url = f"https://api.github.com/repos/{GITHUB_OWNER}/{GITHUB_REPO}/releases?per_page=15"
+    response = requests.get(url, headers=github_headers(), timeout=20)
+    response.raise_for_status()
+    newer = []
+    for release in response.json():
+        if release.get("draft"):
+            continue
+        is_pre = bool(release.get("prerelease"))
+        if include_prerelease:
+            if not is_pre:
+                continue
+        elif is_pre:
+            continue
+        tag = str(release.get("tag_name", "")).strip()
+        if tag.lower().startswith("android-"):
+            continue
+        if find_zip_asset(release) is None:
+            continue
+        if is_newer_version(tag, current_version):
+            newer.append(release)
+    return newer
+
+
 def fetch_latest_release(include_prerelease=False):
     url = f"https://api.github.com/repos/{GITHUB_OWNER}/{GITHUB_REPO}/releases?per_page=15"
     response = requests.get(url, headers=github_headers(), timeout=20)
@@ -331,25 +355,31 @@ def replace_updater_if_needed():
 
 def check_for_updates(parent, include_prerelease=False, silent=False):
     try:
-        release = fetch_latest_release(include_prerelease=include_prerelease)
-        if not release:
+        newer_releases = fetch_newer_releases(CURRENT_VERSION, include_prerelease=include_prerelease)
+        if not newer_releases:
             if not silent:
                 wx.MessageBox(_("Güncelleme bulunamadı."), _("Güncelleme"), wx.OK | wx.ICON_INFORMATION)
             return
 
-        latest_version = release.get("tag_name", "")
-        if not is_newer_version(latest_version, CURRENT_VERSION):
-            if not silent:
-                wx.MessageBox(_("Güncelleme bulunamadı."), _("Güncelleme"), wx.OK | wx.ICON_INFORMATION)
-            return
-
+        release = newer_releases[0]
         asset = find_zip_asset(release)
         if not asset:
             wx.MessageBox(_("Güncelleme ZIP dosyası bulunamadı."), _("Hata"), wx.OK | wx.ICON_ERROR)
             return
 
         language = get_current_language(parent)
-        notes_title, notes_html = extract_release_notes(release.get("body", ""), language)
+        if len(newer_releases) == 1:
+            notes_title, notes_html = extract_release_notes(release.get("body", ""), language)
+        else:
+            combined_parts = []
+            notes_title = _("Yenilikler")
+            for idx, rel in enumerate(newer_releases):
+                t, body_html = extract_release_notes(rel.get("body", ""), language)
+                if idx == 0 and t:
+                    notes_title = t
+                tag = rel.get("tag_name", "")
+                combined_parts.append(f"<h3>{tag}</h3>{body_html}")
+            notes_html = "<hr>".join(combined_parts)
         dlg = UpdateDialog(parent, release, asset, notes_title, notes_html)
         dlg.ShowModal()
         dlg.Destroy()
