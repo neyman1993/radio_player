@@ -36,7 +36,7 @@ jobs:
       uses: softprops/action-gh-release@v2
       with:
         tag_name: v5.1
-        name: "Radio Player (Windows) v5.1"
+        name: "Radio Player Windows x64-bit v5.1"
         make_latest: true
         body: |
           {

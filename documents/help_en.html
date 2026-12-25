@@ -168,6 +168,27 @@
   </li>
 </ul>
 
+<h2>What's New in Version 5.1</h2>
+<ul>
+  <li><strong>Fixed duplicate «My Stations» section:</strong> resolved an issue where «My Stations» appeared twice in the main tree.</li>
+  <li><strong>Optional debug logging in Settings:</strong> added a debug logging toggle in Settings (off by default, can be enabled when needed).</li>
+  <li><strong>Unified update repository:</strong> updated the update checker to filter Windows releases in the shared Windows &amp; Android repository (<code>neyman1993/radio_player</code>).</li>
+</ul>
+
+<h2>What's New in Version 5.0</h2>
+<p><strong>Important notice:</strong> in version 5.0, settings, favorites, and history have migrated to JSON (legacy <code>.pkl</code> files are imported automatically on first launch and removed). Backing up your favorites beforehand is recommended.</p>
+<ol>
+  <li><strong>10-band equalizer (Ctrl + Shift + E):</strong> presets (Pop, Rock, Jazz, Classical, Vocal, Electronic, Bass Boost, etc.) and custom manual sliders, available in Settings and Tools.</li>
+  <li><strong>New «Playback» tab in Settings:</strong> audio device, network buffer, autoplay, equalizer, auto-reconnect (on by default), auto-switch on broken station (off by default), fade in/out (off by default), and volume normalization (off by default).</li>
+  <li><strong>New «Accessibility» tab in Settings:</strong> configure spoken announcements by category or disable them completely.</li>
+  <li><strong>Track history:</strong> optional tree section (off by default) with configurable storage limit, saving played songs with station name and timestamp.</li>
+  <li><strong>Track-split recording &amp; original quality:</strong> split stream recording automatically on metadata changes and record in «Original stream» quality (default).</li>
+  <li><strong>New tools &amp; shortcuts:</strong> Random station (F5), Filter list (Ctrl + Shift + F / Esc), Sorting in Tools (Default, A-Z, Z-A, Popularity, Bitrate), Tree order customization (Settings or Alt + Up/Down), and Playlist reordering in «My Stations» (Alt + X / V / Z).</li>
+  <li><strong>AAC/AAC+ support &amp; live stream info:</strong> displays real bitrate, format, sample rate, and channels in Station Info.</li>
+  <li><strong>13 new genres &amp; catalog translations:</strong> added 13 popular genres and an option to translate country and genre names to the UI language (off by default).</li>
+  <li><strong>Other improvements:</strong> fixed genre station counts (<code>hidebroken=true</code>), improved HTTP redirect handling, auto-check updates (on by default), minimize to tray, multiple instances toggle, clipboard fix on exit, and updated libraries in <code>lib/</code>.</li>
+</ol>
+
 <h2>What's New in Version 4.0</h2>
 <ol>
 
